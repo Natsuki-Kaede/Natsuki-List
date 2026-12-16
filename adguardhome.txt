@@ -2,7 +2,7 @@
 ! Title: Natsuki-List
 ! Description: Mixed AD rules for personal use.
 ! License: GPLv3
-! Last modified: 2026-12-16T11:00:07.877Z
+! Last modified: 2026-12-16T23:00:04.090Z
 !
 ! Compiled by @adguard/hostlist-compiler v1.0.39
 !
@@ -2930,6 +2930,7 @@
 ||671c.pandasuite.io^$dnsrewrite=NOERROR;;
 ||6726lmym.top^$dnsrewrite=NOERROR;;
 ||6735a55d.ngrok.io^$dnsrewrite=NOERROR;;
+||674n92lq5gbrui1jzc7k33bvwbqe4.cfd^$dnsrewrite=NOERROR;;
 ||677.nfnt9g8bq8phgkf9ox91m4v9uewko6uu5gl.cyou^$dnsrewrite=NOERROR;;
 ||67c15249d7.com^$dnsrewrite=NOERROR;;
 ||67o3ee9ywrp69eqz7w.cfd^$dnsrewrite=NOERROR;;
@@ -3187,6 +3188,7 @@
 ||72qj.q9v729ph1rytx3i.cyou^$dnsrewrite=NOERROR;;
 ||72qm2lq3ee9h9kpxevute.cfd^$dnsrewrite=NOERROR;;
 ||72qv9fhgm.com^$dnsrewrite=NOERROR;;
+||72u4tnijh5r292r7fr6me9.rest^$dnsrewrite=NOERROR;;
 ||72xh073u9.com^$dnsrewrite=NOERROR;;
 ||7302dedd02.com^$dnsrewrite=NOERROR;;
 ||730fcb332f.com^$dnsrewrite=NOERROR;;
@@ -3931,6 +3933,7 @@
 ||9fffadcb83.80af4c57a3.com^$dnsrewrite=NOERROR;;
 ||9fgh98k.com^$dnsrewrite=NOERROR;;
 ||9fit2wycor8.bcf64ymzrjzj227h6t.cyou^$dnsrewrite=NOERROR;;
+||9fjc23irftnzchqq7eo.cfd^$dnsrewrite=NOERROR;;
 ||9fpwyqu9ki.ycwuurbbiq6kp7ghb2g.cyou^$dnsrewrite=NOERROR;;
 ||9fqqxlhki9wz7ej3.cfd^$dnsrewrite=NOERROR;;
 ||9fum.ifeng.com^$dnsrewrite=NOERROR;;
@@ -7232,6 +7235,7 @@
 ||acodes.b2b.cn^$dnsrewrite=NOERROR;;
 ||acoineoodlinstaivers.cyou^$dnsrewrite=NOERROR;;
 ||acollector.wb.ru^$dnsrewrite=NOERROR;;
+||acolousjustify.rest^$dnsrewrite=NOERROR;;
 ||acoolalangin.qpon^$dnsrewrite=NOERROR;;
 ||acornorchid.com^$dnsrewrite=NOERROR;;
 ||acorntar.com^$dnsrewrite=NOERROR;;
@@ -10632,6 +10636,7 @@
 ||adsgig.com^$dnsrewrite=NOERROR;;
 ||adsgno.tuinexpress.nl^$dnsrewrite=NOERROR;;
 ||adsgo.nhipcaudautu.vn^$dnsrewrite=NOERROR;;
+||adsgravity.io^$dnsrewrite=NOERROR;;
 ||adsgroup.qq.com^$dnsrewrite=NOERROR;;
 ||adshack.com^$dnsrewrite=NOERROR;;
 ||adshield-fallback-dev-wskxz.b-cdn.net^$dnsrewrite=NOERROR;;
@@ -12131,6 +12136,7 @@
 ||agile-association.pro^$dnsrewrite=NOERROR;;
 ||agileformer.com^$dnsrewrite=NOERROR;;
 ||agileskincareunrented.com^$dnsrewrite=NOERROR;;
+||agilesrv.com^$dnsrewrite=NOERROR;;
 ||agility.cartoonnetwork.com^$dnsrewrite=NOERROR;;
 ||agility.cnn.com^$dnsrewrite=NOERROR;;
 ||agility.cnvrm.com^$dnsrewrite=NOERROR;;
@@ -12735,6 +12741,7 @@
 ||ajrkmx9.com^$dnsrewrite=NOERROR;;
 ||ajrmu.medihealus.com^$dnsrewrite=NOERROR;;
 ||ajrqdnqvslrsy.online^$dnsrewrite=NOERROR;;
+||ajrsuaeuwfljj.site^$dnsrewrite=NOERROR;;
 ||ajs.allnestinfinite.com^$dnsrewrite=NOERROR;;
 ||ajs.bowintelligence.com^$dnsrewrite=NOERROR;;
 ||ajs.laketrend.com^$dnsrewrite=NOERROR;;
@@ -13135,6 +13142,7 @@
 ||alertcitrus.com^$dnsrewrite=NOERROR;;
 ||alertednanesnoebcd.cyou^$dnsrewrite=NOERROR;;
 ||alertgraph.com^$dnsrewrite=NOERROR;;
+||alertkayak.com^$dnsrewrite=NOERROR;;
 ||alerts.ironmountain.com^$dnsrewrite=NOERROR;;
 ||alerts.ndtv.com^$dnsrewrite=NOERROR;;
 ||alerts.steadyapp.com^$dnsrewrite=NOERROR;;
@@ -13218,6 +13226,7 @@
 ||aliccy.theminiforest.com^$dnsrewrite=NOERROR;;
 ||alice.bodyandbrows.com^$dnsrewrite=NOERROR;;
 ||alice.piwiksandbox.com^$dnsrewrite=NOERROR;;
+||alicheldackers.com^$dnsrewrite=NOERROR;;
 ||alictibet.com^$dnsrewrite=NOERROR;;
 ||alidasiping.qpon^$dnsrewrite=NOERROR;;
 ||alidnx.com^$dnsrewrite=NOERROR;;
@@ -14908,6 +14917,7 @@
 ||analytics.fukugyo.app^$dnsrewrite=NOERROR;;
 ||analytics.fukusatogama33.com^$dnsrewrite=NOERROR;;
 ||analytics.fullstak.pl^$dnsrewrite=NOERROR;;
+||analytics.funsites.app^$dnsrewrite=NOERROR;;
 ||analytics.futuro360.com^$dnsrewrite=NOERROR;;
 ||analytics.fxonlinebanking.com^$dnsrewrite=NOERROR;;
 ||analytics.gamedatacrunch.com^$dnsrewrite=NOERROR;;
@@ -16846,6 +16856,7 @@
 ||anonymousdemographics.com^$dnsrewrite=NOERROR;;
 ||anonymousstats.keefox.org^$dnsrewrite=NOERROR;;
 ||anopiasbeguine.qpon^$dnsrewrite=NOERROR;;
+||anopportunitytost.info^$dnsrewrite=NOERROR;;
 ||anosiaknesset.cfd^$dnsrewrite=NOERROR;;
 ||another-photo.pro^$dnsrewrite=NOERROR;;
 ||anothereldestprogeny.com^$dnsrewrite=NOERROR;;
@@ -21913,6 +21924,7 @@
 ||average-movie.com^$dnsrewrite=NOERROR;;
 ||average-statement.com^$dnsrewrite=NOERROR;;
 ||averageactivity.com^$dnsrewrite=NOERROR;;
+||averageblue.com^$dnsrewrite=NOERROR;;
 ||averinierne.cyou^$dnsrewrite=NOERROR;;
 ||avestastupendfreit.cyou^$dnsrewrite=NOERROR;;
 ||aveuglediking.com^$dnsrewrite=NOERROR;;
@@ -23380,6 +23392,7 @@
 ||bargeesaryan.cfd^$dnsrewrite=NOERROR;;
 ||bargingjabber.com^$dnsrewrite=NOERROR;;
 ||barhaldefines.cyou^$dnsrewrite=NOERROR;;
+||baridnecker.com^$dnsrewrite=NOERROR;;
 ||bariesnaw.com^$dnsrewrite=NOERROR;;
 ||baritonepro.com^$dnsrewrite=NOERROR;;
 ||barium.cheezdev.com^$dnsrewrite=NOERROR;;
@@ -23949,6 +23962,7 @@
 ||bdutrfpls.com^$dnsrewrite=NOERROR;;
 ||bduwesnxbmmjq.site^$dnsrewrite=NOERROR;;
 ||bdvcnxgolgaft.website^$dnsrewrite=NOERROR;;
+||bdvdeygkhsadw.website^$dnsrewrite=NOERROR;;
 ||bdvmetricas.banvenez.com.ve^$dnsrewrite=NOERROR;;
 ||bdvrv.fatbraintoys.com^$dnsrewrite=NOERROR;;
 ||bdwahasy.com^$dnsrewrite=NOERROR;;
@@ -24077,6 +24091,7 @@
 ||bearscutte.com^$dnsrewrite=NOERROR;;
 ||bearspice.mobi^$dnsrewrite=NOERROR;;
 ||beastbook.net^$dnsrewrite=NOERROR;;
+||beastcelia.com^$dnsrewrite=NOERROR;;
 ||beastlyfluke.com^$dnsrewrite=NOERROR;;
 ||beat.yourtv.jp^$dnsrewrite=NOERROR;;
 ||beateechafed.com^$dnsrewrite=NOERROR;;
@@ -24103,6 +24118,7 @@
 ||beaver.brush.ninja^$dnsrewrite=NOERROR;;
 ||beaver.livechatlabs.com^$dnsrewrite=NOERROR;;
 ||beaverads.com^$dnsrewrite=NOERROR;;
+||beaversculicid.cyou^$dnsrewrite=NOERROR;;
 ||beavertron.com^$dnsrewrite=NOERROR;;
 ||bebangcaromel.com^$dnsrewrite=NOERROR;;
 ||bebi.com^$dnsrewrite=NOERROR;;
@@ -24124,6 +24140,7 @@
 ||bechd.goodnightfox.com^$dnsrewrite=NOERROR;;
 ||becketcoffee.com^$dnsrewrite=NOERROR;;
 ||beckslouping.cfd^$dnsrewrite=NOERROR;;
+||beclownhaggard.rest^$dnsrewrite=NOERROR;;
 ||beclsbx.icu^$dnsrewrite=NOERROR;;
 ||becode.xiao84.com^$dnsrewrite=NOERROR;;
 ||become.songche.net^$dnsrewrite=NOERROR;;
@@ -24259,6 +24276,7 @@
 ||beignetwabber.cyou^$dnsrewrite=NOERROR;;
 ||beijing.buzhi5.com^$dnsrewrite=NOERROR;;
 ||beijingzhongnanhai.com^$dnsrewrite=NOERROR;;
+||beingravers.cyou^$dnsrewrite=NOERROR;;
 ||beintoo.com^$dnsrewrite=NOERROR;;
 ||beixisys.com^$dnsrewrite=NOERROR;;
 ||beizi.biz^$dnsrewrite=NOERROR;;
@@ -24324,6 +24342,7 @@
 ||belzwnejegbew.site^$dnsrewrite=NOERROR;;
 ||bemataabaze.com^$dnsrewrite=NOERROR;;
 ||bemawalla.com^$dnsrewrite=NOERROR;;
+||bemeetyappy.com^$dnsrewrite=NOERROR;;
 ||bemfc.netconnectdigital.com^$dnsrewrite=NOERROR;;
 ||bemiresdeinos.qpon^$dnsrewrite=NOERROR;;
 ||bemistssabringfodge.cyou^$dnsrewrite=NOERROR;;
@@ -24684,6 +24703,7 @@
 ||bfast.com^$dnsrewrite=NOERROR;;
 ||bfatejqxzleqa.site^$dnsrewrite=NOERROR;;
 ||bfazufjxdghdt.website^$dnsrewrite=NOERROR;;
+||bfbeopgukqgtc.site^$dnsrewrite=NOERROR;;
 ||bfblyaqvcnaat.space^$dnsrewrite=NOERROR;;
 ||bfbna.charleskeith.com^$dnsrewrite=NOERROR;;
 ||bfczpkltindiv.website^$dnsrewrite=NOERROR;;
@@ -26359,6 +26379,7 @@
 ||bmutpdykyxulu.online^$dnsrewrite=NOERROR;;
 ||bmuyov.bobbibrown.co.kr^$dnsrewrite=NOERROR;;
 ||bmuzn.aviatorusa.com^$dnsrewrite=NOERROR;;
+||bmuzuqpiqo5ppz24lmb6qffl.cfd^$dnsrewrite=NOERROR;;
 ||bmvdqqwslbvyo.online^$dnsrewrite=NOERROR;;
 ||bmvij.legacybox.com^$dnsrewrite=NOERROR;;
 ||bmvip.alimama.cn^$dnsrewrite=NOERROR;;
@@ -26514,6 +26535,7 @@
 ||bntsg.feelingsexy.com.au^$dnsrewrite=NOERROR;;
 ||bntuycxcotmwp.space^$dnsrewrite=NOERROR;;
 ||bntvpmcqdmzgf.online^$dnsrewrite=NOERROR;;
+||bnudvbnkebtzp.online^$dnsrewrite=NOERROR;;
 ||bnutnr.landandfarm.com^$dnsrewrite=NOERROR;;
 ||bnvsjg.hometogo.de^$dnsrewrite=NOERROR;;
 ||bnvxcfhdgf.blogspot.com.es^$dnsrewrite=NOERROR;;
@@ -26643,6 +26665,7 @@
 ||boingacridly.com^$dnsrewrite=NOERROR;;
 ||boingbroggle.qpon^$dnsrewrite=NOERROR;;
 ||boipscvjhuyyi.space^$dnsrewrite=NOERROR;;
+||boiteuangtitbits.cyou^$dnsrewrite=NOERROR;;
 ||bojegoju.top^$dnsrewrite=NOERROR;;
 ||bojel.com^$dnsrewrite=NOERROR;;
 ||bok.ad-zahnzentrum-dortmund-karriere.de^$dnsrewrite=NOERROR;;
@@ -28729,6 +28752,7 @@
 ||bxflacvuc.com^$dnsrewrite=NOERROR;;
 ||bxfvaugytecwq.online^$dnsrewrite=NOERROR;;
 ||bxgxdcdnvons.com^$dnsrewrite=NOERROR;;
+||bxgyvwuizfipu.website^$dnsrewrite=NOERROR;;
 ||bxhnfmijbikzg.space^$dnsrewrite=NOERROR;;
 ||bxhnjzyusvery.website^$dnsrewrite=NOERROR;;
 ||bxiaev.linvosges.com^$dnsrewrite=NOERROR;;
@@ -28815,6 +28839,7 @@
 ||bybukaajlyxju.online^$dnsrewrite=NOERROR;;
 ||byccpxuftiemv.website^$dnsrewrite=NOERROR;;
 ||bycsg.oii.la^$dnsrewrite=NOERROR;;
+||bydata.com^$dnsrewrite=NOERROR;;
 ||bydpbpjtbsfta.online^$dnsrewrite=NOERROR;;
 ||bydst.com^$dnsrewrite=NOERROR;;
 ||bydurantr.com^$dnsrewrite=NOERROR;;
@@ -28895,6 +28920,7 @@
 ||bzdljwenoqfbw.online^$dnsrewrite=NOERROR;;
 ||bzdtdagnyiven.space^$dnsrewrite=NOERROR;;
 ||bzdutznootnvg.website^$dnsrewrite=NOERROR;;
+||bzefcjifovbgx.website^$dnsrewrite=NOERROR;;
 ||bzeofwfstrgb.com^$dnsrewrite=NOERROR;;
 ||bzeospwyuungc.site^$dnsrewrite=NOERROR;;
 ||bzfzlj.blackrouge.co.kr^$dnsrewrite=NOERROR;;
@@ -29427,6 +29453,7 @@
 ||caehtveorphwc.space^$dnsrewrite=NOERROR;;
 ||caemajnt.com^$dnsrewrite=NOERROR;;
 ||caerulus.io^$dnsrewrite=NOERROR;;
+||caestusfatback.com^$dnsrewrite=NOERROR;;
 ||cafe-express.fr^$dnsrewrite=NOERROR;;
 ||cafe-latte.myshoplus.com^$dnsrewrite=NOERROR;;
 ||cafe-log.myshoplus.com^$dnsrewrite=NOERROR;;
@@ -30711,6 +30738,7 @@
 ||carnouswoodeny.com^$dnsrewrite=NOERROR;;
 ||carolezaptiehjimpest.cyou^$dnsrewrite=NOERROR;;
 ||caromedlusk.com^$dnsrewrite=NOERROR;;
+||caromelripsaw.cyou^$dnsrewrite=NOERROR;;
 ||carotpoietictopes.qpon^$dnsrewrite=NOERROR;;
 ||carp.amespacios.com^$dnsrewrite=NOERROR;;
 ||carp.spotonevent.no^$dnsrewrite=NOERROR;;
@@ -30896,6 +30924,7 @@
 ||castlereach.com^$dnsrewrite=NOERROR;;
 ||castoola.com^$dnsrewrite=NOERROR;;
 ||castordevata.cyou^$dnsrewrite=NOERROR;;
+||castorswhicken.com^$dnsrewrite=NOERROR;;
 ||castortama.fr^$dnsrewrite=NOERROR;;
 ||casual-sweetsite.com^$dnsrewrite=NOERROR;;
 ||casualcitrus.biz^$dnsrewrite=NOERROR;;
@@ -31016,6 +31045,7 @@
 ||cavalcade86.com^$dnsrewrite=NOERROR;;
 ||cavecurtain.com^$dnsrewrite=NOERROR;;
 ||caveletganoine.qpon^$dnsrewrite=NOERROR;;
+||cavemoss.me^$dnsrewrite=NOERROR;;
 ||cavergalere.com^$dnsrewrite=NOERROR;;
 ||cavernsinaite.com^$dnsrewrite=NOERROR;;
 ||cavewrap.care^$dnsrewrite=NOERROR;;
@@ -32423,6 +32453,7 @@
 ||cfxoaljlopydq.online^$dnsrewrite=NOERROR;;
 ||cfxrrxfl.offerte.newbestagenziatim.it^$dnsrewrite=NOERROR;;
 ||cfyhym.weightwatchers.fr^$dnsrewrite=NOERROR;;
+||cfzgyroisrpse.website^$dnsrewrite=NOERROR;;
 ||cg.thecryptogo.com^$dnsrewrite=NOERROR;;
 ||cg38hrusov.com^$dnsrewrite=NOERROR;;
 ||cgagnozqluasq.online^$dnsrewrite=NOERROR;;
@@ -33433,6 +33464,7 @@
 ||ckrckj.zenick.it^$dnsrewrite=NOERROR;;
 ||ckrf1.com^$dnsrewrite=NOERROR;;
 ||ckrmi.aeropostale.com^$dnsrewrite=NOERROR;;
+||ckrnvbzzyjihe.site^$dnsrewrite=NOERROR;;
 ||ckrosvsppslck.site^$dnsrewrite=NOERROR;;
 ||cks.connatix.com^$dnsrewrite=NOERROR;;
 ||cksfgh.jaycar.com.au^$dnsrewrite=NOERROR;;
@@ -34320,6 +34352,7 @@
 ||clothcreepoak.com^$dnsrewrite=NOERROR;;
 ||clothesgrimily.com^$dnsrewrite=NOERROR;;
 ||clotheswringer.com^$dnsrewrite=NOERROR;;
+||clothfarm.com^$dnsrewrite=NOERROR;;
 ||clothing.blue-industry.com^$dnsrewrite=NOERROR;;
 ||clothing.human.com.pk^$dnsrewrite=NOERROR;;
 ||clothing.smartkidz.dk^$dnsrewrite=NOERROR;;
@@ -34748,6 +34781,7 @@
 ||cmttvv.bonprix.se^$dnsrewrite=NOERROR;;
 ||cmu8y2wm12ooip4nm.cfd^$dnsrewrite=NOERROR;;
 ||cmusnauluocou.online^$dnsrewrite=NOERROR;;
+||cmvgisitaslsd.online^$dnsrewrite=NOERROR;;
 ||cmweb.ilike.alibaba.com^$dnsrewrite=NOERROR;;
 ||cmx.autohome.com.cn^$dnsrewrite=NOERROR;;
 ||cmxtbxbynqi.com^$dnsrewrite=NOERROR;;
@@ -39340,6 +39374,7 @@
 ||cushiondrum.com^$dnsrewrite=NOERROR;;
 ||cushionpig.com^$dnsrewrite=NOERROR;;
 ||cust.dozibd.com^$dnsrewrite=NOERROR;;
+||custodyfogeyoba.cfd^$dnsrewrite=NOERROR;;
 ||custom.admirehaircare.co.uk^$dnsrewrite=NOERROR;;
 ||custom.allin-naturalfood.hu^$dnsrewrite=NOERROR;;
 ||custom.aninu.de^$dnsrewrite=NOERROR;;
@@ -39945,6 +39980,7 @@
 ||czardasshammas.qpon^$dnsrewrite=NOERROR;;
 ||czarishtampans.com^$dnsrewrite=NOERROR;;
 ||czasnakino.pl^$dnsrewrite=NOERROR;;
+||czatal.com^$dnsrewrite=NOERROR;;
 ||czb1wgqx79lef2c.rest^$dnsrewrite=NOERROR;;
 ||czbzqmwgvasbn.online^$dnsrewrite=NOERROR;;
 ||czcmgagjthwgu.site^$dnsrewrite=NOERROR;;
@@ -50221,6 +50257,7 @@
 ||dfb523f308.25e664eaff.com^$dnsrewrite=NOERROR;;
 ||dfbanners.com^$dnsrewrite=NOERROR;;
 ||dfberatcfobzr.online^$dnsrewrite=NOERROR;;
+||dfbuahiebtjcu.space^$dnsrewrite=NOERROR;;
 ||dfcqsybwzgnzy.online^$dnsrewrite=NOERROR;;
 ||dfcznl.hudhomesusa.org^$dnsrewrite=NOERROR;;
 ||dfdgfruitie.xyz^$dnsrewrite=NOERROR;;
@@ -50237,6 +50274,7 @@
 ||dfdghrgb.restaurantkoed.dk^$dnsrewrite=NOERROR;;
 ||dfdghrgb.restaurantkoed.no^$dnsrewrite=NOERROR;;
 ||dfdlicqugsbo.com^$dnsrewrite=NOERROR;;
+||dfdmrfaafkliu.online^$dnsrewrite=NOERROR;;
 ||dfe.mic.mob.com^$dnsrewrite=NOERROR;;
 ||dfec2.com^$dnsrewrite=NOERROR;;
 ||dfefshsmayzfr.online^$dnsrewrite=NOERROR;;
@@ -51485,6 +51523,7 @@
 ||dkeaf.labelland.com^$dnsrewrite=NOERROR;;
 ||dkeer.greenleafblends.us^$dnsrewrite=NOERROR;;
 ||dkejemac.aurratech.it^$dnsrewrite=NOERROR;;
+||dkekeokuibsue.site^$dnsrewrite=NOERROR;;
 ||dkelg.josephjoseph.com^$dnsrewrite=NOERROR;;
 ||dkenfoazc.in^$dnsrewrite=NOERROR;;
 ||dkeoghhmu.in^$dnsrewrite=NOERROR;;
@@ -51697,6 +51736,7 @@
 ||dls-b23-link.ip.twelve99.net.iberostar.com^$dnsrewrite=NOERROR;;
 ||dls-ddc.dqa.samsung.com^$dnsrewrite=NOERROR;;
 ||dls.guidrr.com^$dnsrewrite=NOERROR;;
+||dlsihvemqkywa.online^$dnsrewrite=NOERROR;;
 ||dlso-ap96.macgamingdb.app^$dnsrewrite=NOERROR;;
 ||dlsw.baidu.com^$dnsrewrite=NOERROR;;
 ||dlsw.br.baidu.com^$dnsrewrite=NOERROR;;
@@ -52106,6 +52146,7 @@
 ||dogcbhkupqzor.website^$dnsrewrite=NOERROR;;
 ||dogcollarfavourbluff.com^$dnsrewrite=NOERROR;;
 ||dogearsalypine.cyou^$dnsrewrite=NOERROR;;
+||dogedomzemeism.com^$dnsrewrite=NOERROR;;
 ||dogfalcons.com^$dnsrewrite=NOERROR;;
 ||doggercantala.click^$dnsrewrite=NOERROR;;
 ||doggieruvulasenforth.cyou^$dnsrewrite=NOERROR;;
@@ -52371,6 +52412,7 @@
 ||dotcounter.douyutv.com^$dnsrewrite=NOERROR;;
 ||dotcpzrbubnss.space^$dnsrewrite=NOERROR;;
 ||dotdotlab.com^$dnsrewrite=NOERROR;;
+||doting-luck.com^$dnsrewrite=NOERROR;;
 ||dotlikenoilercurara.cfd^$dnsrewrite=NOERROR;;
 ||dotmetrics.net^$dnsrewrite=NOERROR;;
 ||dotmore.com.tw^$dnsrewrite=NOERROR;;
@@ -52593,6 +52635,7 @@
 ||dpuhlinevz.com^$dnsrewrite=NOERROR;;
 ||dpuosgahj.in^$dnsrewrite=NOERROR;;
 ||dpuplet.net^$dnsrewrite=NOERROR;;
+||dpurwchphqgqv.website^$dnsrewrite=NOERROR;;
 ||dpuxtqqajzwam.store^$dnsrewrite=NOERROR;;
 ||dpuz3hexyabm1.cloudfront.net^$dnsrewrite=NOERROR;;
 ||dpvom.bbselfcare.co^$dnsrewrite=NOERROR;;
@@ -53850,6 +53893,7 @@
 ||dukhntrona.rest^$dnsrewrite=NOERROR;;
 ||dukho.store.thehistorylist.com^$dnsrewrite=NOERROR;;
 ||dukjinqup.in^$dnsrewrite=NOERROR;;
+||dukkerpunkin.rest^$dnsrewrite=NOERROR;;
 ||dukltbnagegre.space^$dnsrewrite=NOERROR;;
 ||dukwznn0x.com^$dnsrewrite=NOERROR;;
 ||dulcianatinga.com^$dnsrewrite=NOERROR;;
@@ -56112,6 +56156,7 @@
 ||edssnet.changchunets.com^$dnsrewrite=NOERROR;;
 ||edt.ellis.digital^$dnsrewrite=NOERROR;;
 ||edtheparllase.com^$dnsrewrite=NOERROR;;
+||edtlwttairkkn.online^$dnsrewrite=NOERROR;;
 ||edtoflyawayutbefo.org^$dnsrewrite=NOERROR;;
 ||edttmar.com^$dnsrewrite=NOERROR;;
 ||edttwm.com^$dnsrewrite=NOERROR;;
@@ -56399,6 +56444,7 @@
 ||egaqgnwwapaqi.site^$dnsrewrite=NOERROR;;
 ||egars.safecastle.com^$dnsrewrite=NOERROR;;
 ||egaxybiqeramc.space^$dnsrewrite=NOERROR;;
+||egbdvmytzqtih.com^$dnsrewrite=NOERROR;;
 ||egbggijlkjwoo.space^$dnsrewrite=NOERROR;;
 ||egbqvs.vila.com^$dnsrewrite=NOERROR;;
 ||egbtcf.shilton.fr^$dnsrewrite=NOERROR;;
@@ -56607,6 +56653,7 @@
 ||eigzldopocmhs.online^$dnsrewrite=NOERROR;;
 ||eihcaairynifs.space^$dnsrewrite=NOERROR;;
 ||eihtu.happiestbaby.com^$dnsrewrite=NOERROR;;
+||eiidoeqthyqlk.site^$dnsrewrite=NOERROR;;
 ||eiiknsfpyarmi.site^$dnsrewrite=NOERROR;;
 ||eiixtnogpnebt.site^$dnsrewrite=NOERROR;;
 ||eiizoc.poeles-et-granules.fr^$dnsrewrite=NOERROR;;
@@ -58252,6 +58299,7 @@
 ||enhancement44.com^$dnsrewrite=NOERROR;;
 ||enhancementstheirstackle.com^$dnsrewrite=NOERROR;;
 ||enheartsteamed.com^$dnsrewrite=NOERROR;;
+||enhortwrack.com^$dnsrewrite=NOERROR;;
 ||enhpltndvvczn.site^$dnsrewrite=NOERROR;;
 ||enhrkpewnbwuu.online^$dnsrewrite=NOERROR;;
 ||eniac.net.jumia.com.gh^$dnsrewrite=NOERROR;;
@@ -58983,6 +59031,7 @@
 ||escape.livelovespa.com^$dnsrewrite=NOERROR;;
 ||eschelesiphoid.com^$dnsrewrite=NOERROR;;
 ||eschemialcove.org^$dnsrewrite=NOERROR;;
+||eschewsmuspike.com^$dnsrewrite=NOERROR;;
 ||eschewsnippled.cfd^$dnsrewrite=NOERROR;;
 ||esclqnhxntiqt.site^$dnsrewrite=NOERROR;;
 ||escolarofficebrasil.euvou.events^$dnsrewrite=NOERROR;;
@@ -59136,6 +59185,7 @@
 ||eswpfkuwyovtm.space^$dnsrewrite=NOERROR;;
 ||eswpwi.xlmoto.pl^$dnsrewrite=NOERROR;;
 ||eswst.longtallsally.com^$dnsrewrite=NOERROR;;
+||esxskova.com^$dnsrewrite=NOERROR;;
 ||esxxcuyrkvnjj.site^$dnsrewrite=NOERROR;;
 ||esydixdtagncd.online^$dnsrewrite=NOERROR;;
 ||esyeqegjjxuwr.website^$dnsrewrite=NOERROR;;
@@ -60276,6 +60326,7 @@
 ||evnt.iol.it^$dnsrewrite=NOERROR;;
 ||evnzcl.ranking.ac^$dnsrewrite=NOERROR;;
 ||evodesafio.evolutioncast.com^$dnsrewrite=NOERROR;;
+||evokeschistsdigmeat.cyou^$dnsrewrite=NOERROR;;
 ||evolationst.mywellnessoffer.com^$dnsrewrite=NOERROR;;
 ||evolutionadv.it^$dnsrewrite=NOERROR;;
 ||evolvedsleep.com^$dnsrewrite=NOERROR;;
@@ -60492,6 +60543,7 @@
 ||excitableminor.com^$dnsrewrite=NOERROR;;
 ||excitead.com^$dnsrewrite=NOERROR;;
 ||excitedazalea.com^$dnsrewrite=NOERROR;;
+||excitedcanoe.com^$dnsrewrite=NOERROR;;
 ||excitedfarm.com^$dnsrewrite=NOERROR;;
 ||excitedgleamingrefrigerate.com^$dnsrewrite=NOERROR;;
 ||excitedloaf.com^$dnsrewrite=NOERROR;;
@@ -60672,6 +60724,7 @@
 ||experiments.sparanoid.net^$dnsrewrite=NOERROR;;
 ||experimentscalp.com^$dnsrewrite=NOERROR;;
 ||experimentsgarnishhalfbrother.com^$dnsrewrite=NOERROR;;
+||expertcaterers.com^$dnsrewrite=NOERROR;;
 ||expertcoueism.cfd^$dnsrewrite=NOERROR;;
 ||expertfang.com^$dnsrewrite=NOERROR;;
 ||expertise.logarithmicsolutions.com^$dnsrewrite=NOERROR;;
@@ -60850,6 +60903,7 @@
 ||eyenox.eschuhe.de^$dnsrewrite=NOERROR;;
 ||eyeofporn.com^$dnsrewrite=NOERROR;;
 ||eyeota.net^$dnsrewrite=NOERROR;;
+||eyepowers.com^$dnsrewrite=NOERROR;;
 ||eyereturn.com^$dnsrewrite=NOERROR;;
 ||eyes.belezapuracosmeticosltda.com^$dnsrewrite=NOERROR;;
 ||eyes.expertcashbuyers.com^$dnsrewrite=NOERROR;;
@@ -60966,6 +61020,7 @@
 ||ezu6rd5.houge.in^$dnsrewrite=NOERROR;;
 ||ezuhbd.industrialdiscount.it^$dnsrewrite=NOERROR;;
 ||ezula.com^$dnsrewrite=NOERROR;;
+||ezuqoaxakaklr.website^$dnsrewrite=NOERROR;;
 ||ezuwejmciolie.online^$dnsrewrite=NOERROR;;
 ||ezuwof.hdis.com^$dnsrewrite=NOERROR;;
 ||ezvimalk.com^$dnsrewrite=NOERROR;;
@@ -61191,6 +61246,7 @@
 ||fab.cozyyards.com^$dnsrewrite=NOERROR;;
 ||fabcharting.com^$dnsrewrite=NOERROR;;
 ||fabcourses.iapcollege.com^$dnsrewrite=NOERROR;;
+||fabdolls.com^$dnsrewrite=NOERROR;;
 ||fabhabitat.fr^$dnsrewrite=NOERROR;;
 ||fabhufgoqumwk.space^$dnsrewrite=NOERROR;;
 ||fabio.ilydecor.com^$dnsrewrite=NOERROR;;
@@ -61789,6 +61845,7 @@
 ||fbbho.smalls.com^$dnsrewrite=NOERROR;;
 ||fbbjzowgnryzw.site^$dnsrewrite=NOERROR;;
 ||fbbkummweffmoy.com^$dnsrewrite=NOERROR;;
+||fbbqdflzsfbtq.website^$dnsrewrite=NOERROR;;
 ||fbc1.fullblastcreative.ca^$dnsrewrite=NOERROR;;
 ||fbcapi.avent-media.fr^$dnsrewrite=NOERROR;;
 ||fbcapi.ayuverabd.com^$dnsrewrite=NOERROR;;
@@ -61924,6 +61981,7 @@
 ||fcfa9c85a8.106778d1a7.com^$dnsrewrite=NOERROR;;
 ||fcfelxzilblvm.site^$dnsrewrite=NOERROR;;
 ||fcfgnzaozklfp.space^$dnsrewrite=NOERROR;;
+||fcfkcnduikpsp.site^$dnsrewrite=NOERROR;;
 ||fcfvj.drinkag1.com^$dnsrewrite=NOERROR;;
 ||fcgatc.keessmit.de^$dnsrewrite=NOERROR;;
 ||fcgtrj.com^$dnsrewrite=NOERROR;;
@@ -62059,6 +62117,7 @@
 ||fdt.kraken.com^$dnsrewrite=NOERROR;;
 ||fdtarpaueilvrs.com^$dnsrewrite=NOERROR;;
 ||fdueqkflucika.online^$dnsrewrite=NOERROR;;
+||fdumqsggteegd.space^$dnsrewrite=NOERROR;;
 ||fdusyjfvfodrs.online^$dnsrewrite=NOERROR;;
 ||fdv77tcm.bsteuern.com^$dnsrewrite=NOERROR;;
 ||fdvdsaixfridm.online^$dnsrewrite=NOERROR;;
@@ -62251,6 +62310,7 @@
 ||fenxwelzmarye.space^$dnsrewrite=NOERROR;;
 ||feo.alldent-frankfurt.de^$dnsrewrite=NOERROR;;
 ||feodumcresc.cfd^$dnsrewrite=NOERROR;;
+||feodumreit.cyou^$dnsrewrite=NOERROR;;
 ||feowerdamping.com^$dnsrewrite=NOERROR;;
 ||fepete.ch^$dnsrewrite=NOERROR;;
 ||feppiu.systemaction.es^$dnsrewrite=NOERROR;;
@@ -63377,6 +63437,7 @@
 ||fipsta.urbanara.at^$dnsrewrite=NOERROR;;
 ||fipsta.urbanara.co.uk^$dnsrewrite=NOERROR;;
 ||fipsta.worldfitness.de^$dnsrewrite=NOERROR;;
+||fiptbcdtxckde.online^$dnsrewrite=NOERROR;;
 ||fiqaz.yourtmj.com^$dnsrewrite=NOERROR;;
 ||fiqdivrz.channable.com^$dnsrewrite=NOERROR;;
 ||fiqnnneyfiwxw.online^$dnsrewrite=NOERROR;;
@@ -63825,6 +63886,7 @@
 ||flaxstar.mobi^$dnsrewrite=NOERROR;;
 ||flaxstar.pro^$dnsrewrite=NOERROR;;
 ||flaxyennuis.rest^$dnsrewrite=NOERROR;;
+||flayburelly.com^$dnsrewrite=NOERROR;;
 ||flbgjqtmvlbvq.site^$dnsrewrite=NOERROR;;
 ||flbox.net^$dnsrewrite=NOERROR;;
 ||flbxucmaubexw.space^$dnsrewrite=NOERROR;;
@@ -64556,6 +64618,7 @@
 ||formattingcells.com^$dnsrewrite=NOERROR;;
 ||formelamulae.com^$dnsrewrite=NOERROR;;
 ||formerdrearybiopsy.com^$dnsrewrite=NOERROR;;
+||formerrewall.cfd^$dnsrewrite=NOERROR;;
 ||formersbulls.qpon^$dnsrewrite=NOERROR;;
 ||formerseparation.com^$dnsrewrite=NOERROR;;
 ||formfitabgleich.formfit.store^$dnsrewrite=NOERROR;;
@@ -64655,6 +64718,7 @@
 ||fortbeach.com^$dnsrewrite=NOERROR;;
 ||fortdebtor.com^$dnsrewrite=NOERROR;;
 ||forter.com^$dnsrewrite=NOERROR;;
+||fortestnow.click^$dnsrewrite=NOERROR;;
 ||forthright-film.com^$dnsrewrite=NOERROR;;
 ||forthwithresistsew.com^$dnsrewrite=NOERROR;;
 ||fortnight.space^$dnsrewrite=NOERROR;;
@@ -67414,6 +67478,7 @@
 ||gcvvonniryzal.com^$dnsrewrite=NOERROR;;
 ||gcw*.2liang.cn^$dnsrewrite=NOERROR;;
 ||gcwbg.l2wf6uxn3jgfj6yf.cyou^$dnsrewrite=NOERROR;;
+||gcwjzmskqecmt.space^$dnsrewrite=NOERROR;;
 ||gcwlkudaxdohy.space^$dnsrewrite=NOERROR;;
 ||gcwnbtwedkpdz.site^$dnsrewrite=NOERROR;;
 ||gcwubi.happypancake.fi^$dnsrewrite=NOERROR;;
@@ -67658,6 +67723,7 @@
 ||genieessp.com^$dnsrewrite=NOERROR;;
 ||genieesspv.jp^$dnsrewrite=NOERROR;;
 ||genieprosescherzi.qpon^$dnsrewrite=NOERROR;;
+||genieskerfsherry.cfd^$dnsrewrite=NOERROR;;
 ||geniistunnedmongol.cfd^$dnsrewrite=NOERROR;;
 ||genipspillion.com^$dnsrewrite=NOERROR;;
 ||geniusdexchange.com^$dnsrewrite=NOERROR;;
@@ -70906,6 +70972,7 @@
 ||govzzpzvfwctr.site^$dnsrewrite=NOERROR;;
 ||gowanhoises.com^$dnsrewrite=NOERROR;;
 ||gowanslased.rest^$dnsrewrite=NOERROR;;
+||gowlandseginus.com^$dnsrewrite=NOERROR;;
 ||gownbea.icu^$dnsrewrite=NOERROR;;
 ||gownflattery.com^$dnsrewrite=NOERROR;;
 ||gowst.matson.nl^$dnsrewrite=NOERROR;;
@@ -70945,6 +71012,7 @@
 ||gpgsy.breezy.golf^$dnsrewrite=NOERROR;;
 ||gpgzbl.artistguitars.com.au^$dnsrewrite=NOERROR;;
 ||gphbgsxsflkmx.website^$dnsrewrite=NOERROR;;
+||gpheudqgrcnkt.site^$dnsrewrite=NOERROR;;
 ||gphim.drinkctrl.com^$dnsrewrite=NOERROR;;
 ||gphljspaprvsl.online^$dnsrewrite=NOERROR;;
 ||gphnmtjcyivjc.site^$dnsrewrite=NOERROR;;
@@ -71742,6 +71810,7 @@
 ||gtfctvvjgdiep.space^$dnsrewrite=NOERROR;;
 ||gtfcy.oddmuse.co.uk^$dnsrewrite=NOERROR;;
 ||gtfhxnzvbdaig.space^$dnsrewrite=NOERROR;;
+||gtfphkejfimwz.space^$dnsrewrite=NOERROR;;
 ||gtfzlpzgoydqv.site^$dnsrewrite=NOERROR;;
 ||gtfzyeftkexvo.site^$dnsrewrite=NOERROR;;
 ||gtg.agentattraction.io^$dnsrewrite=NOERROR;;
@@ -78592,6 +78661,7 @@
 ||handymandeveloper.com^$dnsrewrite=NOERROR;;
 ||handyonion.com^$dnsrewrite=NOERROR;;
 ||hangdogshuntersudd.cyou^$dnsrewrite=NOERROR;;
+||hangepmweather.cfd^$dnsrewrite=NOERROR;;
 ||hangingduro.com^$dnsrewrite=NOERROR;;
 ||hangoverknock.com^$dnsrewrite=NOERROR;;
 ||hangshogginschiefty.cfd^$dnsrewrite=NOERROR;;
@@ -79557,6 +79627,7 @@
 ||herdutmostslush.com^$dnsrewrite=NOERROR;;
 ||heredomain.stape.dev^$dnsrewrite=NOERROR;;
 ||herefwukou.org^$dnsrewrite=NOERROR;;
+||hereonanoint.com^$dnsrewrite=NOERROR;;
 ||heresanothernicemess.com^$dnsrewrite=NOERROR;;
 ||herft8xiemep1en8pi7fk86v.rest^$dnsrewrite=NOERROR;;
 ||heritagebathrooms.fr^$dnsrewrite=NOERROR;;
@@ -80283,6 +80354,7 @@
 ||hixwwert.in^$dnsrewrite=NOERROR;;
 ||hixxuctufod.in^$dnsrewrite=NOERROR;;
 ||hixyhbsodvkip.site^$dnsrewrite=NOERROR;;
+||hixz8po6ui9t3pq8v.cfd^$dnsrewrite=NOERROR;;
 ||hiya.broono.pet^$dnsrewrite=NOERROR;;
 ||hiyksu.karllagerfeldparis.com^$dnsrewrite=NOERROR;;
 ||hiynedguboxqm.website^$dnsrewrite=NOERROR;;
@@ -82037,6 +82109,7 @@
 ||hvesuc.fitwinkel.nl^$dnsrewrite=NOERROR;;
 ||hvevwsqsvpoml.website^$dnsrewrite=NOERROR;;
 ||hvfcq.hunterbellnyc.com^$dnsrewrite=NOERROR;;
+||hvfifibkhxrvy.online^$dnsrewrite=NOERROR;;
 ||hvfilosbqpzdf.online^$dnsrewrite=NOERROR;;
 ||hvgxphrklbtix.site^$dnsrewrite=NOERROR;;
 ||hvher.murdycreative.co^$dnsrewrite=NOERROR;;
@@ -82323,6 +82396,7 @@
 ||hypophyse.hirngespins.de^$dnsrewrite=NOERROR;;
 ||hypothesisgarden.com^$dnsrewrite=NOERROR;;
 ||hypptujyuaxyz.space^$dnsrewrite=NOERROR;;
+||hypvclgvuviuq.website^$dnsrewrite=NOERROR;;
 ||hypwbv.xyz^$dnsrewrite=NOERROR;;
 ||hyqyzafquudxp.online^$dnsrewrite=NOERROR;;
 ||hyracidstaid.com^$dnsrewrite=NOERROR;;
@@ -83175,6 +83249,7 @@
 ||ifgvv.pondfountaindepot.com^$dnsrewrite=NOERROR;;
 ||ifi-trk.informa.com^$dnsrewrite=NOERROR;;
 ||ifigent.com^$dnsrewrite=NOERROR;;
+||ifknfqcfksyrb.space^$dnsrewrite=NOERROR;;
 ||ifkzro.llbean.co.jp^$dnsrewrite=NOERROR;;
 ||iflqxkawkuanc.online^$dnsrewrite=NOERROR;;
 ||ifmazzwntwnwg.site^$dnsrewrite=NOERROR;;
@@ -83260,6 +83335,7 @@
 ||ignefkiypvogx.site^$dnsrewrite=NOERROR;;
 ||ignfa.rowenhomes.com^$dnsrewrite=NOERROR;;
 ||ignhl.aura.com^$dnsrewrite=NOERROR;;
+||ignifylipworkbaizas.cyou^$dnsrewrite=NOERROR;;
 ||ignis.kicker.at^$dnsrewrite=NOERROR;;
 ||ignis.kicker.ch^$dnsrewrite=NOERROR;;
 ||ignis.kicker.de^$dnsrewrite=NOERROR;;
@@ -86289,6 +86365,7 @@
 ||inhumyszolcov.space^$dnsrewrite=NOERROR;;
 ||inicio.villamuebles.com^$dnsrewrite=NOERROR;;
 ||inigocorral.rest^$dnsrewrite=NOERROR;;
+||inilzbasplbsc.website^$dnsrewrite=NOERROR;;
 ||iniquegearbox.com^$dnsrewrite=NOERROR;;
 ||init-kqt.com^$dnsrewrite=NOERROR;;
 ||init.blackcrow.ai^$dnsrewrite=NOERROR;;
@@ -86327,6 +86404,7 @@
 ||inl.adbureau.net^$dnsrewrite=NOERROR;;
 ||inlacedtecta.com^$dnsrewrite=NOERROR;;
 ||inlar.xyz^$dnsrewrite=NOERROR;;
+||inleistkiszdj.site^$dnsrewrite=NOERROR;;
 ||inlessjennier.cfd^$dnsrewrite=NOERROR;;
 ||inliersilicamvalyl.cyou^$dnsrewrite=NOERROR;;
 ||inlinefascia.com^$dnsrewrite=NOERROR;;
@@ -87586,6 +87664,7 @@
 ||irxwjn.toraiz.jp^$dnsrewrite=NOERROR;;
 ||irxztgrjaalny.online^$dnsrewrite=NOERROR;;
 ||iry7addri8.com^$dnsrewrite=NOERROR;;
+||irydxyrhbilvn.site^$dnsrewrite=NOERROR;;
 ||iryiikxealejx.site^$dnsrewrite=NOERROR;;
 ||irzdkfmbzbhcm.site^$dnsrewrite=NOERROR;;
 ||irzebpsbojrbp.space^$dnsrewrite=NOERROR;;
@@ -87670,6 +87749,7 @@
 ||isoflorcowponydrawees.cfd^$dnsrewrite=NOERROR;;
 ||isolatedfrom82.com^$dnsrewrite=NOERROR;;
 ||isolatedovercomepasted.com^$dnsrewrite=NOERROR;;
+||isonymyrehearingenit.cyou^$dnsrewrite=NOERROR;;
 ||isoptichabiru.com^$dnsrewrite=NOERROR;;
 ||isoucarmtosoz.online^$dnsrewrite=NOERROR;;
 ||isovav.akomeya.jp^$dnsrewrite=NOERROR;;
@@ -88109,6 +88189,7 @@
 ||ixjtbtvo.lifestyle.genixwearbd.com^$dnsrewrite=NOERROR;;
 ||ixjtpbj.cn^$dnsrewrite=NOERROR;;
 ||ixkkcgzxxcuba.online^$dnsrewrite=NOERROR;;
+||ixkrvoclhdjtj.website^$dnsrewrite=NOERROR;;
 ||ixkwmkvldknyj.space^$dnsrewrite=NOERROR;;
 ||ixlnharurbvjq.space^$dnsrewrite=NOERROR;;
 ||ixlplfpqttclo.online^$dnsrewrite=NOERROR;;
@@ -88193,6 +88274,7 @@
 ||izcftgjuemufo.site^$dnsrewrite=NOERROR;;
 ||izcjyeehxaesm.online^$dnsrewrite=NOERROR;;
 ||izdonegkaboga.website^$dnsrewrite=NOERROR;;
+||izdqjwkgioinb.site^$dnsrewrite=NOERROR;;
 ||izeczulkfstho.site^$dnsrewrite=NOERROR;;
 ||izeeto.com^$dnsrewrite=NOERROR;;
 ||izegag.shop24direct.de^$dnsrewrite=NOERROR;;
@@ -88218,6 +88300,7 @@
 ||izjbgrgowopaz.space^$dnsrewrite=NOERROR;;
 ||izjvndjendqdv.website^$dnsrewrite=NOERROR;;
 ||izjvodkymrzkt.site^$dnsrewrite=NOERROR;;
+||izkec4l744l7pvx5yjg5zp9rm6rjexlk9x.rest^$dnsrewrite=NOERROR;;
 ||izkgl35mq.com^$dnsrewrite=NOERROR;;
 ||izkgpsqkkhnqr.online^$dnsrewrite=NOERROR;;
 ||izkxnspcawiil.website^$dnsrewrite=NOERROR;;
@@ -89405,6 +89488,7 @@
 ||jizzads.com^$dnsrewrite=NOERROR;;
 ||jizzarchives.com^$dnsrewrite=NOERROR;;
 ||jj.amargadgets.com.bd^$dnsrewrite=NOERROR;;
+||jj0vthns6k.com^$dnsrewrite=NOERROR;;
 ||jj2.festivalquebecjazzenjuin.com^$dnsrewrite=NOERROR;;
 ||jj40z.amacx.co.uk^$dnsrewrite=NOERROR;;
 ||jj40z.amacx.com^$dnsrewrite=NOERROR;;
@@ -90037,6 +90121,7 @@
 ||jpayu6di.icu^$dnsrewrite=NOERROR;;
 ||jpbphraoemadf.online^$dnsrewrite=NOERROR;;
 ||jpbsggqehlopl.online^$dnsrewrite=NOERROR;;
+||jpbszplfbscgj.site^$dnsrewrite=NOERROR;;
 ||jpcbwgndalsqk.online^$dnsrewrite=NOERROR;;
 ||jpcjzcrkrugie.online^$dnsrewrite=NOERROR;;
 ||jpcondmntznwm.site^$dnsrewrite=NOERROR;;
@@ -90675,6 +90760,7 @@
 ||juicycash.net^$dnsrewrite=NOERROR;;
 ||juicyjacens.com^$dnsrewrite=NOERROR;;
 ||juicyt.juicysms.com^$dnsrewrite=NOERROR;;
+||juihmbpgedcxr.site^$dnsrewrite=NOERROR;;
 ||jujcjz.xyz^$dnsrewrite=NOERROR;;
 ||jujrwt.kasseler-jobanzeiger.de^$dnsrewrite=NOERROR;;
 ||jujtcq.amnibus.com^$dnsrewrite=NOERROR;;
@@ -91024,6 +91110,7 @@
 ||jygotubvpyguak.com^$dnsrewrite=NOERROR;;
 ||jygowfxkzsajg.space^$dnsrewrite=NOERROR;;
 ||jygslk.dynamiteclothing.com^$dnsrewrite=NOERROR;;
+||jyguujhwqjykq.website^$dnsrewrite=NOERROR;;
 ||jygxzxvyopqmn.space^$dnsrewrite=NOERROR;;
 ||jygyrxjwiccts.online^$dnsrewrite=NOERROR;;
 ||jyhghrqqtoaef.site^$dnsrewrite=NOERROR;;
@@ -91099,6 +91186,7 @@
 ||jzhmyuoynx.com^$dnsrewrite=NOERROR;;
 ||jzhnqycanbvsn.space^$dnsrewrite=NOERROR;;
 ||jzixypd.icu^$dnsrewrite=NOERROR;;
+||jzjaonvsphmbi.space^$dnsrewrite=NOERROR;;
 ||jzjtijnsgpnpe.site^$dnsrewrite=NOERROR;;
 ||jzjwjkphcdjpo.website^$dnsrewrite=NOERROR;;
 ||jzjxmj.com^$dnsrewrite=NOERROR;;
@@ -91867,6 +91955,7 @@
 ||kentent.stre4mplay.one^$dnsrewrite=NOERROR;;
 ||kentiagambrel.com^$dnsrewrite=NOERROR;;
 ||kentinedafile.org^$dnsrewrite=NOERROR;;
+||kentleflash.com^$dnsrewrite=NOERROR;;
 ||kentleocyte.com^$dnsrewrite=NOERROR;;
 ||kenuu.howardbentleyauto.com^$dnsrewrite=NOERROR;;
 ||kenwgjb2r.nwtgecmgxcwkbrpt36.cyou^$dnsrewrite=NOERROR;;
@@ -92239,6 +92328,7 @@
 ||kihbjhizmskug.online^$dnsrewrite=NOERROR;;
 ||kihkudwal.in^$dnsrewrite=NOERROR;;
 ||kihudevo.pro^$dnsrewrite=NOERROR;;
+||kiieoijxelipb.space^$dnsrewrite=NOERROR;;
 ||kiiewncsjkmon.site^$dnsrewrite=NOERROR;;
 ||kiitsl.icu^$dnsrewrite=NOERROR;;
 ||kiiytlrwnoptz.site^$dnsrewrite=NOERROR;;
@@ -92726,6 +92816,7 @@
 ||kmaagycbjbnwf.site^$dnsrewrite=NOERROR;;
 ||kmabdhzknqtne.space^$dnsrewrite=NOERROR;;
 ||kmahykmbkzrch.online^$dnsrewrite=NOERROR;;
+||kmamziabfo.in^$dnsrewrite=NOERROR;;
 ||kmbopoie.com^$dnsrewrite=NOERROR;;
 ||kmbvclcac.com^$dnsrewrite=NOERROR;;
 ||kmcsqxlrwvxyh.space^$dnsrewrite=NOERROR;;
@@ -94630,6 +94721,7 @@
 ||laredoutee.fr^$dnsrewrite=NOERROR;;
 ||laredoutre.fr^$dnsrewrite=NOERROR;;
 ||lareplubliquedespyrenees.fr^$dnsrewrite=NOERROR;;
+||large-ear.pro^$dnsrewrite=NOERROR;;
 ||largebrass.com^$dnsrewrite=NOERROR;;
 ||largeconfusion.com^$dnsrewrite=NOERROR;;
 ||largeer.com^$dnsrewrite=NOERROR;;
@@ -95018,6 +95110,7 @@
 ||lcwuumcuzbjhp.site^$dnsrewrite=NOERROR;;
 ||lcwzz5yioikpr18c74g8.ex9pqpu7jewt7xr.cyou^$dnsrewrite=NOERROR;;
 ||lcycv.summitmetals.com^$dnsrewrite=NOERROR;;
+||lcygixfi.in^$dnsrewrite=NOERROR;;
 ||lczoidhsuvuyu.site^$dnsrewrite=NOERROR;;
 ||lcztnn.asics-trading.co.jp^$dnsrewrite=NOERROR;;
 ||ld.ldeen.net^$dnsrewrite=NOERROR;;
@@ -95373,6 +95466,7 @@
 ||legrando.fr^$dnsrewrite=NOERROR;;
 ||legsuicidal.com^$dnsrewrite=NOERROR;;
 ||lehami.zelao.com.br^$dnsrewrite=NOERROR;;
+||lehmeraciculamarsha.cfd^$dnsrewrite=NOERROR;;
 ||lehmergambits.click^$dnsrewrite=NOERROR;;
 ||lehrmanhylomyssofties.cfd^$dnsrewrite=NOERROR;;
 ||lehrreiced.com^$dnsrewrite=NOERROR;;
@@ -97840,6 +97934,7 @@
 ||lnqpirercpmot.site^$dnsrewrite=NOERROR;;
 ||lnqxpebsginlg.website^$dnsrewrite=NOERROR;;
 ||lnr82b1jgw.casinouden.dk^$dnsrewrite=NOERROR;;
+||lnrkewnbpnqpk.online^$dnsrewrite=NOERROR;;
 ||lnsass.lovenspice.com^$dnsrewrite=NOERROR;;
 ||lnsiurd.com^$dnsrewrite=NOERROR;;
 ||lntkpnabkmgqp.site^$dnsrewrite=NOERROR;;
@@ -106363,6 +106458,7 @@
 ||lqm.io^$dnsrewrite=NOERROR;;
 ||lqnra.sokolovelaw.com^$dnsrewrite=NOERROR;;
 ||lqopyc.beermachines.ru^$dnsrewrite=NOERROR;;
+||lqpgqbtafi.com^$dnsrewrite=NOERROR;;
 ||lqpvvd.naadam.co^$dnsrewrite=NOERROR;;
 ||lqpzdi.coppel.com^$dnsrewrite=NOERROR;;
 ||lqrpahutfjqjo.site^$dnsrewrite=NOERROR;;
@@ -106879,6 +106975,7 @@
 ||luxope.com^$dnsrewrite=NOERROR;;
 ||luxsgear.com^$dnsrewrite=NOERROR;;
 ||luxtrailer.bowlus.com^$dnsrewrite=NOERROR;;
+||luxulgxiguybb.website^$dnsrewrite=NOERROR;;
 ||luxup.ru^$dnsrewrite=NOERROR;;
 ||luxup2.ru^$dnsrewrite=NOERROR;;
 ||luxupadva.com^$dnsrewrite=NOERROR;;
@@ -107023,6 +107120,7 @@
 ||lxbqknmo.com^$dnsrewrite=NOERROR;;
 ||lxbwquyuoovrx.space^$dnsrewrite=NOERROR;;
 ||lxckra.lottemart.com^$dnsrewrite=NOERROR;;
+||lxcqxkdcierdd.online^$dnsrewrite=NOERROR;;
 ||lxdjujrwkorbm.space^$dnsrewrite=NOERROR;;
 ||lxdwht.com^$dnsrewrite=NOERROR;;
 ||lxfhwenj.vetnordic.com^$dnsrewrite=NOERROR;;
@@ -107772,6 +107870,7 @@
 ||mahantdominuspedros.cfd^$dnsrewrite=NOERROR;;
 ||mahassvibccui.store^$dnsrewrite=NOERROR;;
 ||mahatroo.com^$dnsrewrite=NOERROR;;
+||mahdicroftslums.cfd^$dnsrewrite=NOERROR;;
 ||mahfrwpkcnjcv.space^$dnsrewrite=NOERROR;;
 ||mahfuz.onlineserviceagencyuk.com^$dnsrewrite=NOERROR;;
 ||mahid.hatbazar.online^$dnsrewrite=NOERROR;;
@@ -118108,6 +118207,7 @@
 ||mfomwtxsbaukl.space^$dnsrewrite=NOERROR;;
 ||mfqdo.jpcycles.com^$dnsrewrite=NOERROR;;
 ||mfr9n3o8.xyz^$dnsrewrite=NOERROR;;
+||mfrdknwfrkgzv.site^$dnsrewrite=NOERROR;;
 ||mfrvwwyviutsk.website^$dnsrewrite=NOERROR;;
 ||mfrwdfpakegrk.online^$dnsrewrite=NOERROR;;
 ||mft.net.home24.fr^$dnsrewrite=NOERROR;;
@@ -118170,6 +118270,7 @@
 ||mgieqnribzfxq.space^$dnsrewrite=NOERROR;;
 ||mgivkqk.cn^$dnsrewrite=NOERROR;;
 ||mgixgn.wittchen.com^$dnsrewrite=NOERROR;;
+||mgjnhxlqbhv.com^$dnsrewrite=NOERROR;;
 ||mgkjakbwzcrla.online^$dnsrewrite=NOERROR;;
 ||mgky6yjwq.com^$dnsrewrite=NOERROR;;
 ||mgl4yuoj4htpkz.cfd^$dnsrewrite=NOERROR;;
@@ -118532,6 +118633,7 @@
 ||mindenegyben.com^$dnsrewrite=NOERROR;;
 ||mindenegybenblog.hu^$dnsrewrite=NOERROR;;
 ||mindenegybenblog.net^$dnsrewrite=NOERROR;;
+||minderdecision.com^$dnsrewrite=NOERROR;;
 ||mindershrimp.com^$dnsrewrite=NOERROR;;
 ||mindersiwan.com^$dnsrewrite=NOERROR;;
 ||minderspresoak.com^$dnsrewrite=NOERROR;;
@@ -120991,6 +121093,7 @@
 ||muffledmy.com^$dnsrewrite=NOERROR;;
 ||mugapi.lazzarionline.com^$dnsrewrite=NOERROR;;
 ||mugcix.hessnatur.com^$dnsrewrite=NOERROR;;
+||muggarreedits.click^$dnsrewrite=NOERROR;;
 ||muggedregent.com^$dnsrewrite=NOERROR;;
 ||muggilytunnit.cfd^$dnsrewrite=NOERROR;;
 ||muggpolys.com^$dnsrewrite=NOERROR;;
@@ -121317,6 +121420,7 @@
 ||mwanawadmxic.in^$dnsrewrite=NOERROR;;
 ||mwandlx.top^$dnsrewrite=NOERROR;;
 ||mwbamtruiyvrt.site^$dnsrewrite=NOERROR;;
+||mwbfchluxoovy.online^$dnsrewrite=NOERROR;;
 ||mwbhkv.plasico.bg^$dnsrewrite=NOERROR;;
 ||mwbhwpawseqch.website^$dnsrewrite=NOERROR;;
 ||mwbilx.pisos.com^$dnsrewrite=NOERROR;;
@@ -121341,6 +121445,7 @@
 ||mwotyunctxlxx.site^$dnsrewrite=NOERROR;;
 ||mwozucdauekyx.site^$dnsrewrite=NOERROR;;
 ||mwp.motowippe.de^$dnsrewrite=NOERROR;;
+||mwplppzrcxiqk.online^$dnsrewrite=NOERROR;;
 ||mwqxkshueflnl.site^$dnsrewrite=NOERROR;;
 ||mwrgi.com^$dnsrewrite=NOERROR;;
 ||mws.verisk.com^$dnsrewrite=NOERROR;;
@@ -122546,6 +122651,7 @@
 ||nbygn.athleticbees.com^$dnsrewrite=NOERROR;;
 ||nbyzajbqcjruf.online^$dnsrewrite=NOERROR;;
 ||nbyzrdjsondlh.space^$dnsrewrite=NOERROR;;
+||nbzpdcbmvofkh.online^$dnsrewrite=NOERROR;;
 ||nc.5.p2l.info^$dnsrewrite=NOERROR;;
 ||nc.newcyclereablp.com.br^$dnsrewrite=NOERROR;;
 ||nc004x.corp.youdao.com^$dnsrewrite=NOERROR;;
@@ -122674,6 +122780,7 @@
 ||ndcywq.ullapopken.fr^$dnsrewrite=NOERROR;;
 ||ndd3wvq0cw.com^$dnsrewrite=NOERROR;;
 ||nddlfmvbww.com^$dnsrewrite=NOERROR;;
+||nddubgyefstjo.space^$dnsrewrite=NOERROR;;
 ||ndeaevniyitst.site^$dnsrewrite=NOERROR;;
 ||ndegj3peoh.com^$dnsrewrite=NOERROR;;
 ||ndenceschemica.org^$dnsrewrite=NOERROR;;
@@ -122849,6 +122956,7 @@
 ||nelhon.com^$dnsrewrite=NOERROR;;
 ||nellbeakerconsistency.com^$dnsrewrite=NOERROR;;
 ||nelo2-col.linecorp.com^$dnsrewrite=NOERROR;;
+||nelo2-col.navercorp.com^$dnsrewrite=NOERROR;;
 ||nelonenmedia-pmd-ads-*.nm-stream.nelonenmedia.fi^$dnsrewrite=NOERROR;;
 ||nelp-defender.pro^$dnsrewrite=NOERROR;;
 ||nelsonsbubby.com^$dnsrewrite=NOERROR;;
@@ -124277,6 +124385,7 @@
 ||nlpnh.superiorseating.com^$dnsrewrite=NOERROR;;
 ||nlps.nextlevelpublicspeaking.com^$dnsrewrite=NOERROR;;
 ||nlptn.sassybash.com^$dnsrewrite=NOERROR;;
+||nlrumpgvgrrs.com^$dnsrewrite=NOERROR;;
 ||nlsgostuanbpy.website^$dnsrewrite=NOERROR;;
 ||nlsmhyylwozop.site^$dnsrewrite=NOERROR;;
 ||nltcs.idfnet.net^$dnsrewrite=NOERROR;;
@@ -124938,6 +125047,7 @@
 ||nplden.legionathletics.com^$dnsrewrite=NOERROR;;
 ||nplsxlziftfbnk.com^$dnsrewrite=NOERROR;;
 ||nplutstbfgyso.online^$dnsrewrite=NOERROR;;
+||nplzwbknsuncy.site^$dnsrewrite=NOERROR;;
 ||npmeflfn.kelvelo.com^$dnsrewrite=NOERROR;;
 ||npmfetklmwfzj.online^$dnsrewrite=NOERROR;;
 ||npmpecd.com^$dnsrewrite=NOERROR;;
@@ -125209,6 +125319,7 @@
 ||nshadr.atomicboxx.com^$dnsrewrite=NOERROR;;
 ||nshvhfw.cn^$dnsrewrite=NOERROR;;
 ||nshvjayrvuykf.online^$dnsrewrite=NOERROR;;
+||nshyeddlmogud.site^$dnsrewrite=NOERROR;;
 ||nshyf.cowlingandwilcox.com^$dnsrewrite=NOERROR;;
 ||nsibgi.gadventures.com.au^$dnsrewrite=NOERROR;;
 ||nsikar.ackermann.ch^$dnsrewrite=NOERROR;;
@@ -125882,6 +125993,7 @@
 ||nyohikihjztcq.space^$dnsrewrite=NOERROR;;
 ||nyom.nyambay.com^$dnsrewrite=NOERROR;;
 ||nyowisuptywgt.online^$dnsrewrite=NOERROR;;
+||nypersonprotected.org^$dnsrewrite=NOERROR;;
 ||nyphgxjomnbne.online^$dnsrewrite=NOERROR;;
 ||nyqcl.tooturnttony.com^$dnsrewrite=NOERROR;;
 ||nyqisqlogwnnr.online^$dnsrewrite=NOERROR;;
@@ -125906,6 +126018,7 @@
 ||nyvzpilagsogq.space^$dnsrewrite=NOERROR;;
 ||nywbhaaanfpqj.site^$dnsrewrite=NOERROR;;
 ||nywomens.ubmfashion.com^$dnsrewrite=NOERROR;;
+||nyxfxhrvaoykh.space^$dnsrewrite=NOERROR;;
 ||nyxlkqteuosyx.website^$dnsrewrite=NOERROR;;
 ||nyyneamtxxdcv.site^$dnsrewrite=NOERROR;;
 ||nyysubkgvbjhq.site^$dnsrewrite=NOERROR;;
@@ -127033,6 +127146,7 @@
 ||ogzucf.all4golf.de^$dnsrewrite=NOERROR;;
 ||ogzwxfqdketms.site^$dnsrewrite=NOERROR;;
 ||oh.5.p2l.info^$dnsrewrite=NOERROR;;
+||oh4jvaxpas.com^$dnsrewrite=NOERROR;;
 ||ohabyhzhqzinz.space^$dnsrewrite=NOERROR;;
 ||ohaeh.osmotics.com^$dnsrewrite=NOERROR;;
 ||ohakzs.beliani.fr^$dnsrewrite=NOERROR;;
@@ -128429,6 +128543,7 @@
 ||oossod.potterybarn.ae^$dnsrewrite=NOERROR;;
 ||oot59rxrwm.com^$dnsrewrite=NOERROR;;
 ||ootidbaleys.cfd^$dnsrewrite=NOERROR;;
+||ootogjssagsnn.space^$dnsrewrite=NOERROR;;
 ||ootyx24.com^$dnsrewrite=NOERROR;;
 ||oouezduuhcwhx.space^$dnsrewrite=NOERROR;;
 ||oouhas.cheapcruises.com^$dnsrewrite=NOERROR;;
@@ -129254,6 +129369,7 @@
 ||ostgcawizznse.online^$dnsrewrite=NOERROR;;
 ||ostlerscil.com^$dnsrewrite=NOERROR;;
 ||ostlon.com^$dnsrewrite=NOERROR;;
+||ostpozjwqtjhu.space^$dnsrewrite=NOERROR;;
 ||ostrich.getschools.org^$dnsrewrite=NOERROR;;
 ||ostrich.hegic-tokenizer.co^$dnsrewrite=NOERROR;;
 ||ostrich.pergaudiaadastra.de^$dnsrewrite=NOERROR;;
@@ -129581,6 +129697,7 @@
 ||outrotomr.com^$dnsrewrite=NOERROR;;
 ||outseenorkhon.com^$dnsrewrite=NOERROR;;
 ||outsidevibe.com^$dnsrewrite=NOERROR;;
+||outsighsettos.com^$dnsrewrite=NOERROR;;
 ||outskirtsgrey.com^$dnsrewrite=NOERROR;;
 ||outsliggooa.com^$dnsrewrite=NOERROR;;
 ||outsmart56.com^$dnsrewrite=NOERROR;;
@@ -129672,6 +129789,7 @@
 ||overtakecharley.com^$dnsrewrite=NOERROR;;
 ||overthrowgrass.com^$dnsrewrite=NOERROR;;
 ||overthrowslash.com^$dnsrewrite=NOERROR;;
+||overtipterrorsdites.cfd^$dnsrewrite=NOERROR;;
 ||overture.com^$dnsrewrite=NOERROR;;
 ||overture34.top^$dnsrewrite=NOERROR;;
 ||overturnelse.com^$dnsrewrite=NOERROR;;
@@ -129694,6 +129812,7 @@
 ||ovmrti.sassyclassy.de^$dnsrewrite=NOERROR;;
 ||ovnccdqzclehr.site^$dnsrewrite=NOERROR;;
 ||ovnrmvg.cn^$dnsrewrite=NOERROR;;
+||ovofagdhgjqqx.site^$dnsrewrite=NOERROR;;
 ||ovologyskyways.cyou^$dnsrewrite=NOERROR;;
 ||ovomqo.e-menessaptieka.lv^$dnsrewrite=NOERROR;;
 ||ovp.iris.tv^$dnsrewrite=NOERROR;;
@@ -131852,7 +131971,6 @@
 ||pbikowiwtqlpd.website^$dnsrewrite=NOERROR;;
 ||pbiownjpdczcz.online^$dnsrewrite=NOERROR;;
 ||pbizeusoaxyfl.online^$dnsrewrite=NOERROR;;
-||pbjs-stream.bydata.com^$dnsrewrite=NOERROR;;
 ||pbkbdwcqvirjx.site^$dnsrewrite=NOERROR;;
 ||pbkexxgndyysd.online^$dnsrewrite=NOERROR;;
 ||pbkila.tonitrus.de^$dnsrewrite=NOERROR;;
@@ -131978,6 +132096,7 @@
 ||pciidk.shopee.vn^$dnsrewrite=NOERROR;;
 ||pciokm.glamuse.com^$dnsrewrite=NOERROR;;
 ||pcitaaeimgifl.online^$dnsrewrite=NOERROR;;
+||pciykygquroef.site^$dnsrewrite=NOERROR;;
 ||pcjdovrvkaija.online^$dnsrewrite=NOERROR;;
 ||pcjfhudtfgbmm.site^$dnsrewrite=NOERROR;;
 ||pckgatups.bond^$dnsrewrite=NOERROR;;
@@ -134404,6 +134523,7 @@
 ||pljayblicfbcw.website^$dnsrewrite=NOERROR;;
 ||pljuin.lensmode.com^$dnsrewrite=NOERROR;;
 ||pljwgqmzwiirx.site^$dnsrewrite=NOERROR;;
+||plkfzcwtoxazm.online^$dnsrewrite=NOERROR;;
 ||plkhvn.keibi-baito.com^$dnsrewrite=NOERROR;;
 ||plklgqedwlhfn.space^$dnsrewrite=NOERROR;;
 ||plkyjbew.com^$dnsrewrite=NOERROR;;
@@ -134576,6 +134696,7 @@
 ||pmensrl.cn^$dnsrewrite=NOERROR;;
 ||pmetrics.lilly.com^$dnsrewrite=NOERROR;;
 ||pmfahgvvqiyyz.online^$dnsrewrite=NOERROR;;
+||pmffnwbmqcyeh.site^$dnsrewrite=NOERROR;;
 ||pmfmtnykkgpsa.website^$dnsrewrite=NOERROR;;
 ||pmgcc.regencyfragrances.ie^$dnsrewrite=NOERROR;;
 ||pmgdj.tabitabags.ch^$dnsrewrite=NOERROR;;
@@ -136099,6 +136220,7 @@
 ||prl.adasgxsp.cc^$dnsrewrite=NOERROR;;
 ||prlik.site^$dnsrewrite=NOERROR;;
 ||prlioxb.cn^$dnsrewrite=NOERROR;;
+||prlnlwybpzoru.online^$dnsrewrite=NOERROR;;
 ||prlqvaxljviwu.site^$dnsrewrite=NOERROR;;
 ||prmtch.com^$dnsrewrite=NOERROR;;
 ||prmtracking.com^$dnsrewrite=NOERROR;;
@@ -136828,6 +136950,7 @@
 ||psrfbr.icu^$dnsrewrite=NOERROR;;
 ||psrxidtefbfzz.site^$dnsrewrite=NOERROR;;
 ||pssdizllddxeq.site^$dnsrewrite=NOERROR;;
+||psserffgkfkcf.website^$dnsrewrite=NOERROR;;
 ||psserviceonline.com^$dnsrewrite=NOERROR;;
 ||psseycnscpvfe.space^$dnsrewrite=NOERROR;;
 ||psshqlfxthaza.online^$dnsrewrite=NOERROR;;
@@ -137813,6 +137936,7 @@
 ||pxdhy.nutraville.com^$dnsrewrite=NOERROR;;
 ||pxdtkukiwrgiy.site^$dnsrewrite=NOERROR;;
 ||pxfheijvtbkik.website^$dnsrewrite=NOERROR;;
+||pxflejiqzekjx.online^$dnsrewrite=NOERROR;;
 ||pxgpnp.angara.com^$dnsrewrite=NOERROR;;
 ||pxgruigwgorib.website^$dnsrewrite=NOERROR;;
 ||pxgynnjtdxwsb.site^$dnsrewrite=NOERROR;;
@@ -138582,6 +138706,7 @@
 ||qgnjagnvbajux.online^$dnsrewrite=NOERROR;;
 ||qgo3pp.5vpgg1pvvgiev3qgc5.cyou^$dnsrewrite=NOERROR;;
 ||qgooqrubsgwgk.online^$dnsrewrite=NOERROR;;
+||qgoxmkalmktln.space^$dnsrewrite=NOERROR;;
 ||qgphn.iamfy.co^$dnsrewrite=NOERROR;;
 ||qgpsrnpchevrc.site^$dnsrewrite=NOERROR;;
 ||qgpsz.armedforcesgear.com^$dnsrewrite=NOERROR;;
@@ -138890,6 +139015,7 @@
 ||qlfqkjluvz.com^$dnsrewrite=NOERROR;;
 ||qlhbogdkshotr.website^$dnsrewrite=NOERROR;;
 ||qlhjhftuamztl.site^$dnsrewrite=NOERROR;;
+||qlhthxhmhgjkk.site^$dnsrewrite=NOERROR;;
 ||qlihcdthteggq.site^$dnsrewrite=NOERROR;;
 ||qlink.net.mydays.de^$dnsrewrite=NOERROR;;
 ||qliqxaxsajpls.space^$dnsrewrite=NOERROR;;
@@ -139873,6 +139999,7 @@
 ||qvfklbtiguihz.website^$dnsrewrite=NOERROR;;
 ||qvfmpqrd.com^$dnsrewrite=NOERROR;;
 ||qvfvah7jyb.com^$dnsrewrite=NOERROR;;
+||qvfyvpdowfmez.online^$dnsrewrite=NOERROR;;
 ||qvguycxjhleob.online^$dnsrewrite=NOERROR;;
 ||qvhpekykxvzdx.site^$dnsrewrite=NOERROR;;
 ||qvhwedkmacmgp.space^$dnsrewrite=NOERROR;;
@@ -139982,6 +140109,7 @@
 ||qwtrmnaewnctq.space^$dnsrewrite=NOERROR;;
 ||qwtvtf.smiggle.co.nz^$dnsrewrite=NOERROR;;
 ||qwubjdcxzwwpw.site^$dnsrewrite=NOERROR;;
+||qwuwfbfoqkihk.site^$dnsrewrite=NOERROR;;
 ||qwuylnl.com^$dnsrewrite=NOERROR;;
 ||qwvcwefqcijv.com^$dnsrewrite=NOERROR;;
 ||qwvhatqjlfbmp.online^$dnsrewrite=NOERROR;;
@@ -140562,6 +140690,7 @@
 ||ranchospsw.com^$dnsrewrite=NOERROR;;
 ||ranchsatin.com^$dnsrewrite=NOERROR;;
 ||rancidmorsel.com^$dnsrewrite=NOERROR;;
+||rancorpoldron.cfd^$dnsrewrite=NOERROR;;
 ||rancorsmiserly.com^$dnsrewrite=NOERROR;;
 ||rand.propspotter.com.au^$dnsrewrite=NOERROR;;
 ||randanspartan.com^$dnsrewrite=NOERROR;;
@@ -142337,6 +142466,7 @@
 ||resources.xo.com^$dnsrewrite=NOERROR;;
 ||resources2.secureforms.mcafee.com^$dnsrewrite=NOERROR;;
 ||resources4gaming.com^$dnsrewrite=NOERROR;;
+||resourcetech.click^$dnsrewrite=NOERROR;;
 ||respectfullyalternate.com^$dnsrewrite=NOERROR;;
 ||respectfullypronounced.com^$dnsrewrite=NOERROR;;
 ||respectivegentlecontinual.com^$dnsrewrite=NOERROR;;
@@ -142490,6 +142620,7 @@
 ||retaingravely.com^$dnsrewrite=NOERROR;;
 ||retaliateseized.com^$dnsrewrite=NOERROR;;
 ||retaliatespiritual.com^$dnsrewrite=NOERROR;;
+||retansongbag.com^$dnsrewrite=NOERROR;;
 ||retapedamidase.com^$dnsrewrite=NOERROR;;
 ||retarddisposedespot.com^$dnsrewrite=NOERROR;;
 ||retarget.gites-de-france.com^$dnsrewrite=NOERROR;;
@@ -142879,6 +143010,7 @@
 ||rgwh5935ta.com^$dnsrewrite=NOERROR;;
 ||rgwhbjbbfwitt.site^$dnsrewrite=NOERROR;;
 ||rgwsxtshgpjwp.online^$dnsrewrite=NOERROR;;
+||rgwxkutftfnsb.site^$dnsrewrite=NOERROR;;
 ||rgxbnnwjgyjcj.online^$dnsrewrite=NOERROR;;
 ||rgxbzejaiwfhf.online^$dnsrewrite=NOERROR;;
 ||rgxqdzkajysfj.website^$dnsrewrite=NOERROR;;
@@ -143195,6 +143327,7 @@
 ||rise.puppremios.com^$dnsrewrite=NOERROR;;
 ||rise.superkeno.net^$dnsrewrite=NOERROR;;
 ||risemiddleagedmart.com^$dnsrewrite=NOERROR;;
+||risesdarger.rest^$dnsrewrite=NOERROR;;
 ||risfbmwmhgnim.site^$dnsrewrite=NOERROR;;
 ||rishisbirring.rest^$dnsrewrite=NOERROR;;
 ||risingestrange.com^$dnsrewrite=NOERROR;;
@@ -143961,6 +144094,7 @@
 ||router.onofficeom.com^$dnsrewrite=NOERROR;;
 ||router28.net.anwalt.de^$dnsrewrite=NOERROR;;
 ||routes.navibration.com^$dnsrewrite=NOERROR;;
+||routesdeepish.cfd^$dnsrewrite=NOERROR;;
 ||routeserve.info^$dnsrewrite=NOERROR;;
 ||routhssortly.com^$dnsrewrite=NOERROR;;
 ||routingdoggish.com^$dnsrewrite=NOERROR;;
@@ -144235,6 +144369,7 @@
 ||rrypbcicshtso.online^$dnsrewrite=NOERROR;;
 ||rryzkhavvrpuj.online^$dnsrewrite=NOERROR;;
 ||rrz9gvyr643p8cf93p.bf8eulp1crk7jwfk.cyou^$dnsrewrite=NOERROR;;
+||rrzaymoibbrxk.online^$dnsrewrite=NOERROR;;
 ||rrzhbr.djoser.nl^$dnsrewrite=NOERROR;;
 ||rrzjma.ecoprodukt.sk^$dnsrewrite=NOERROR;;
 ||rrzmvc.aziocorp.com^$dnsrewrite=NOERROR;;
@@ -145368,6 +145503,7 @@
 ||rudloffreset.com^$dnsrewrite=NOERROR;;
 ||rudousgillied.com^$dnsrewrite=NOERROR;;
 ||rudr-events.joybird.com^$dnsrewrite=NOERROR;;
+||rudtrack.theepochtimes.com^$dnsrewrite=NOERROR;;
 ||ruecaeeedvyel.online^$dnsrewrite=NOERROR;;
 ||ruefll.kahi.co.kr^$dnsrewrite=NOERROR;;
 ||ruefujqlinmem.online^$dnsrewrite=NOERROR;;
@@ -147520,6 +147656,7 @@
 ||safebrowse.com^$dnsrewrite=NOERROR;;
 ||safegraph.com^$dnsrewrite=NOERROR;;
 ||safeguardemergency.com^$dnsrewrite=NOERROR;;
+||safelevel.pro^$dnsrewrite=NOERROR;;
 ||safelistextreme.com^$dnsrewrite=NOERROR;;
 ||safemoneycard-ss.olladeals.com^$dnsrewrite=NOERROR;;
 ||safeoffers.pro^$dnsrewrite=NOERROR;;
@@ -149202,6 +149339,7 @@
 ||sdvcre.credijusto.com^$dnsrewrite=NOERROR;;
 ||sdveio8xk2.com^$dnsrewrite=NOERROR;;
 ||sdvfvgj.cn^$dnsrewrite=NOERROR;;
+||sdvnalywjleyj.online^$dnsrewrite=NOERROR;;
 ||sdvpvjlspoz.com^$dnsrewrite=NOERROR;;
 ||sdvsv.com^$dnsrewrite=NOERROR;;
 ||sdvwr.nevisport.com^$dnsrewrite=NOERROR;;
@@ -150172,6 +150310,7 @@
 ||seijlfsx.com^$dnsrewrite=NOERROR;;
 ||seinesanisoyl.cyou^$dnsrewrite=NOERROR;;
 ||seineslimpsey.cfd^$dnsrewrite=NOERROR;;
+||seiningspanged.rest^$dnsrewrite=NOERROR;;
 ||seitekdhgusym.website^$dnsrewrite=NOERROR;;
 ||seityaquilon.com^$dnsrewrite=NOERROR;;
 ||seiyuu.ne.jp^$dnsrewrite=NOERROR;;
@@ -150426,6 +150565,7 @@
 ||sentimentalhind.com^$dnsrewrite=NOERROR;;
 ||sentimentalrailing.com^$dnsrewrite=NOERROR;;
 ||sentimentbuttertrapped.com^$dnsrewrite=NOERROR;;
+||sentimentrichfling.org^$dnsrewrite=NOERROR;;
 ||sentimentssmuggleask.com^$dnsrewrite=NOERROR;;
 ||sentinelbi.com^$dnsrewrite=NOERROR;;
 ||sentinelp.com^$dnsrewrite=NOERROR;;
@@ -160022,6 +160162,7 @@
 ||slapswingthrough.com^$dnsrewrite=NOERROR;;
 ||slaqandsan.xyz^$dnsrewrite=NOERROR;;
 ||slarthmordieu.cfd^$dnsrewrite=NOERROR;;
+||slashercampit.com^$dnsrewrite=NOERROR;;
 ||slashstar.net^$dnsrewrite=NOERROR;;
 ||slashtotoaba.cyou^$dnsrewrite=NOERROR;;
 ||slate-assets.click^$dnsrewrite=NOERROR;;
@@ -165635,6 +165776,7 @@
 ||smudgecarpal.com^$dnsrewrite=NOERROR;;
 ||smudgesalcayde.cfd^$dnsrewrite=NOERROR;;
 ||smuengage.smu.edu.sg^$dnsrewrite=NOERROR;;
+||smugbicrons.click^$dnsrewrite=NOERROR;;
 ||smugismloper.cfd^$dnsrewrite=NOERROR;;
 ||smugiving.smu.edu.sg^$dnsrewrite=NOERROR;;
 ||smugnow.com^$dnsrewrite=NOERROR;;
@@ -167090,6 +167232,7 @@
 ||spatzleecotype.com^$dnsrewrite=NOERROR;;
 ||spayardursid.com^$dnsrewrite=NOERROR;;
 ||spaysferned.rest^$dnsrewrite=NOERROR;;
+||spbdkiohsfaov.online^$dnsrewrite=NOERROR;;
 ||spbgc.com^$dnsrewrite=NOERROR;;
 ||spbllcnonbskj.space^$dnsrewrite=NOERROR;;
 ||spc.personalcreations.com^$dnsrewrite=NOERROR;;
@@ -180283,6 +180426,7 @@
 ||stagelink.supershare.com^$dnsrewrite=NOERROR;;
 ||stagelink.youareaceo.com^$dnsrewrite=NOERROR;;
 ||stagepopkek.com^$dnsrewrite=NOERROR;;
+||stageseila.com^$dnsrewrite=NOERROR;;
 ||stageseshoals.com^$dnsrewrite=NOERROR;;
 ||stagesgtm.phonephotoawards.com^$dnsrewrite=NOERROR;;
 ||stagesms.mcafee.com^$dnsrewrite=NOERROR;;
@@ -180356,6 +180500,7 @@
 ||standingbreederpitiful.com^$dnsrewrite=NOERROR;;
 ||standpointbluffybluffy.com^$dnsrewrite=NOERROR;;
 ||standstock.net^$dnsrewrite=NOERROR;;
+||stanielbriss.com^$dnsrewrite=NOERROR;;
 ||stanksswear.com^$dnsrewrite=NOERROR;;
 ||stanzytkyx.com^$dnsrewrite=NOERROR;;
 ||stap.atividadescursiva.com^$dnsrewrite=NOERROR;;
@@ -187817,6 +187962,7 @@
 ||stoneaster.com^$dnsrewrite=NOERROR;;
 ||stonechin.com^$dnsrewrite=NOERROR;;
 ||stonenleprid.click^$dnsrewrite=NOERROR;;
+||stonepeak.me^$dnsrewrite=NOERROR;;
 ||stonepole.com^$dnsrewrite=NOERROR;;
 ||stonetumble.com^$dnsrewrite=NOERROR;;
 ||stonewillow.biz^$dnsrewrite=NOERROR;;
@@ -188696,6 +188842,7 @@
 ||sub2.avgle.com^$dnsrewrite=NOERROR;;
 ||sub2tech.com^$dnsrewrite=NOERROR;;
 ||subag.freexxxbase.com^$dnsrewrite=NOERROR;;
+||subahsovert.click^$dnsrewrite=NOERROR;;
 ||subanunrevive.com^$dnsrewrite=NOERROR;;
 ||subareamerels.cyou^$dnsrewrite=NOERROR;;
 ||subareawarfare.cyou^$dnsrewrite=NOERROR;;
@@ -189007,6 +189154,7 @@
 ||sunmaker.com^$dnsrewrite=NOERROR;;
 ||sunmedia.tv^$dnsrewrite=NOERROR;;
 ||sunnilygaiting.cfd^$dnsrewrite=NOERROR;;
+||sunnismappert.cfd^$dnsrewrite=NOERROR;;
 ||sunnshele.com^$dnsrewrite=NOERROR;;
 ||sunnwereass.com^$dnsrewrite=NOERROR;;
 ||sunny-measurement.pro^$dnsrewrite=NOERROR;;
@@ -189904,6 +190052,7 @@
 ||swobbottsintrail.cfd^$dnsrewrite=NOERROR;;
 ||swollenbasis.com^$dnsrewrite=NOERROR;;
 ||swonswksodcbc.website^$dnsrewrite=NOERROR;;
+||swoonunbaste.click^$dnsrewrite=NOERROR;;
 ||swordblock.com^$dnsrewrite=NOERROR;;
 ||swordedsuresh.cfd^$dnsrewrite=NOERROR;;
 ||swordfish.elvietanny.com^$dnsrewrite=NOERROR;;
@@ -190331,6 +190480,7 @@
 ||syzygalsawwort.cfd^$dnsrewrite=NOERROR;;
 ||syzygalvervepeculia.cyou^$dnsrewrite=NOERROR;;
 ||sz.pyrulaupstage.qpon^$dnsrewrite=NOERROR;;
+||szaakhpxrruum.site^$dnsrewrite=NOERROR;;
 ||szabadonebredok.info^$dnsrewrite=NOERROR;;
 ||szafvjdd.icu^$dnsrewrite=NOERROR;;
 ||szakms.bygghemma.se^$dnsrewrite=NOERROR;;
@@ -194023,7 +194173,6 @@
 ||telemetry.bowflex.com^$dnsrewrite=NOERROR;;
 ||telemetry.boxt.co.uk^$dnsrewrite=NOERROR;;
 ||telemetry.business.githubcopilot.com^$dnsrewrite=NOERROR;;
-||telemetry.bydata.com^$dnsrewrite=NOERROR;;
 ||telemetry.canva.com^$dnsrewrite=NOERROR;;
 ||telemetry.cardfactory.co.uk^$dnsrewrite=NOERROR;;
 ||telemetry.cfraresearch.com^$dnsrewrite=NOERROR;;
@@ -195332,6 +195481,7 @@
 ||tiktokpangle.us^$dnsrewrite=NOERROR;;
 ||tiku.io^$dnsrewrite=NOERROR;;
 ||tikva-1.com^$dnsrewrite=NOERROR;;
+||tikxaztvqtsqg.website^$dnsrewrite=NOERROR;;
 ||tikzycjyhvlbu.site^$dnsrewrite=NOERROR;;
 ||tiladlolbtu.in^$dnsrewrite=NOERROR;;
 ||tilanalytics.timesinternet.in^$dnsrewrite=NOERROR;;
@@ -195645,6 +195795,7 @@
 ||tjswoufpfcltp.online^$dnsrewrite=NOERROR;;
 ||tjtawartfkjpb.site^$dnsrewrite=NOERROR;;
 ||tjtzp.cheekies.com^$dnsrewrite=NOERROR;;
+||tjuiriiscwgnl.space^$dnsrewrite=NOERROR;;
 ||tjumv.mindgamesfragrance.com^$dnsrewrite=NOERROR;;
 ||tjv251109ads.com^$dnsrewrite=NOERROR;;
 ||tjv260529xxx.com^$dnsrewrite=NOERROR;;
@@ -195887,6 +196038,7 @@
 ||tkaxszeqntbiu.online^$dnsrewrite=NOERROR;;
 ||tkb.taximarc-knokke.be^$dnsrewrite=NOERROR;;
 ||tkbo.com^$dnsrewrite=NOERROR;;
+||tkbrzqpducdzo.site^$dnsrewrite=NOERROR;;
 ||tkbtgedqqopnz.site^$dnsrewrite=NOERROR;;
 ||tkcatrun.aotter.net^$dnsrewrite=NOERROR;;
 ||tkcatwalk.aotter.net^$dnsrewrite=NOERROR;;
@@ -196674,6 +196826,7 @@
 ||toodlerehouse.com^$dnsrewrite=NOERROR;;
 ||tooibkwmdhtdi.website^$dnsrewrite=NOERROR;;
 ||tookcheckout.com^$dnsrewrite=NOERROR;;
+||toolachdiswit.com^$dnsrewrite=NOERROR;;
 ||toolaward.com^$dnsrewrite=NOERROR;;
 ||toolbar.baidu.com^$dnsrewrite=NOERROR;;
 ||toolbar.complex.com^$dnsrewrite=NOERROR;;
@@ -196800,6 +196953,7 @@
 ||toplist.throughput.de^$dnsrewrite=NOERROR;;
 ||toplistcity.com^$dnsrewrite=NOERROR;;
 ||topmeds10.com^$dnsrewrite=NOERROR;;
+||topmenpoppets.cyou^$dnsrewrite=NOERROR;;
 ||topmmorpgsites.com^$dnsrewrite=NOERROR;;
 ||topmosthoatzin.qpon^$dnsrewrite=NOERROR;;
 ||topmostshrink.com^$dnsrewrite=NOERROR;;
@@ -202498,6 +202652,7 @@
 ||tracktop.eletricaserpal.com.br^$dnsrewrite=NOERROR;;
 ||trackv-test.esearchvision.com^$dnsrewrite=NOERROR;;
 ||trackvoluum.com^$dnsrewrite=NOERROR;;
+||trackwbamedia.com^$dnsrewrite=NOERROR;;
 ||trackwilltrk.com^$dnsrewrite=NOERROR;;
 ||trackzd.com^$dnsrewrite=NOERROR;;
 ||tracot.com^$dnsrewrite=NOERROR;;
@@ -203289,6 +203444,7 @@
 ||triphasil.4.p2l.info^$dnsrewrite=NOERROR;;
 ||tripinpremiumsnacks.com^$dnsrewrite=NOERROR;;
 ||triplasqueeldivast.cfd^$dnsrewrite=NOERROR;;
+||triplcoolant.cyou^$dnsrewrite=NOERROR;;
 ||tripledeliveryinstance.com^$dnsrewrite=NOERROR;;
 ||tripledlivetin.rest^$dnsrewrite=NOERROR;;
 ||triplelarge.com^$dnsrewrite=NOERROR;;
@@ -204592,6 +204748,7 @@
 ||tshts.xaliorganics.com^$dnsrewrite=NOERROR;;
 ||tshuxi.bbqguys.com^$dnsrewrite=NOERROR;;
 ||tshvyovuuyxyh.site^$dnsrewrite=NOERROR;;
+||tsihbeldtbuwr.space^$dnsrewrite=NOERROR;;
 ||tsiwqtng8huauw30n.com^$dnsrewrite=NOERROR;;
 ||tsj0.madeindesign.com^$dnsrewrite=NOERROR;;
 ||tsjt0k8wa.com^$dnsrewrite=NOERROR;;
@@ -207238,6 +207395,7 @@
 ||umuiz.heritagecares.com^$dnsrewrite=NOERROR;;
 ||umuoekkwazn.com^$dnsrewrite=NOERROR;;
 ||umuraaajkrkxl.space^$dnsrewrite=NOERROR;;
+||umvgapsyxpbcj.site^$dnsrewrite=NOERROR;;
 ||umvgtzcfnbbmv.space^$dnsrewrite=NOERROR;;
 ||umvhu.mycalmi.com^$dnsrewrite=NOERROR;;
 ||umvtri.trenirkaren.sk^$dnsrewrite=NOERROR;;
@@ -209823,6 +209981,7 @@
 ||v5.viayonetici.com^$dnsrewrite=NOERROR;;
 ||v533u5akce.com^$dnsrewrite=NOERROR;;
 ||v53groc9v.com^$dnsrewrite=NOERROR;;
+||v57ujb9puiy3mcg7y48etyk9c.rest^$dnsrewrite=NOERROR;;
 ||v5mtuln578i8c2lir91754i77z.cfd^$dnsrewrite=NOERROR;;
 ||v5rv8mnfk.com^$dnsrewrite=NOERROR;;
 ||v6.viayonetici.com^$dnsrewrite=NOERROR;;
@@ -210010,6 +210169,7 @@
 ||vanlifehunt.com^$dnsrewrite=NOERROR;;
 ||vanmh.bestbullysticks.com^$dnsrewrite=NOERROR;;
 ||vannedrigsenbrave.cfd^$dnsrewrite=NOERROR;;
+||vannetpillet.com^$dnsrewrite=NOERROR;;
 ||vanns.sokolovelaw.com^$dnsrewrite=NOERROR;;
 ||vanqrf.pcrichard.com^$dnsrewrite=NOERROR;;
 ||vanrcoanza.in^$dnsrewrite=NOERROR;;
@@ -210157,6 +210317,7 @@
 ||vbnji2n837hiogntp6t.cfd^$dnsrewrite=NOERROR;;
 ||vbnmjjda.xyz^$dnsrewrite=NOERROR;;
 ||vbnritbsiqqar.online^$dnsrewrite=NOERROR;;
+||vbopenbiznew.top^$dnsrewrite=NOERROR;;
 ||vbpnp.cledepeaubeaute.com^$dnsrewrite=NOERROR;;
 ||vbptk.childcarebusinessgrowthlive.com^$dnsrewrite=NOERROR;;
 ||vbrhb.drinkmauds.com^$dnsrewrite=NOERROR;;
@@ -211799,6 +211960,7 @@
 ||vkuvwgvyeqwmy.site^$dnsrewrite=NOERROR;;
 ||vkuwrp.remorques-discount.com^$dnsrewrite=NOERROR;;
 ||vkvmatnuscqkn.space^$dnsrewrite=NOERROR;;
+||vkvmvsyhpmwqd.online^$dnsrewrite=NOERROR;;
 ||vkxyjj.g2a.com^$dnsrewrite=NOERROR;;
 ||vkzkmfqcediaf.site^$dnsrewrite=NOERROR;;
 ||vl037.net.anwalt.de^$dnsrewrite=NOERROR;;
@@ -212349,6 +212511,7 @@
 ||vqfyoaemuefsk.store^$dnsrewrite=NOERROR;;
 ||vqghlnhtosfng.space^$dnsrewrite=NOERROR;;
 ||vqhg8wq3qvjf4.63jxvbki8n4ccr3uc6z.cyou^$dnsrewrite=NOERROR;;
+||vqigkokdfskyh.space^$dnsrewrite=NOERROR;;
 ||vqimst.seoneemall.com^$dnsrewrite=NOERROR;;
 ||vqiopvwlcnmsj.online^$dnsrewrite=NOERROR;;
 ||vqjacf.mauriziocollectionstore.com^$dnsrewrite=NOERROR;;
@@ -213259,6 +213422,7 @@
 ||w88.thelionking.co.uk^$dnsrewrite=NOERROR;;
 ||w88.videos.parksmedia.disney.go.com^$dnsrewrite=NOERROR;;
 ||w88.wireless.go.com^$dnsrewrite=NOERROR;;
+||w88kwcuyxm4t8o87z8x.rest^$dnsrewrite=NOERROR;;
 ||w890.denvergazette.com^$dnsrewrite=NOERROR;;
 ||w8j3w3vz7ymbtxmgfr13lqubz6yz8nr31k.cfd^$dnsrewrite=NOERROR;;
 ||w8n97pkzn6.com^$dnsrewrite=NOERROR;;
@@ -213816,6 +213980,7 @@
 ||wbmbr16tt.com^$dnsrewrite=NOERROR;;
 ||wbmfujsctdtcly.com^$dnsrewrite=NOERROR;;
 ||wbmuakyzdpylq.website^$dnsrewrite=NOERROR;;
+||wbmyvlcdgxjnn.space^$dnsrewrite=NOERROR;;
 ||wbnidphydrpkz.site^$dnsrewrite=NOERROR;;
 ||wbnijy.bakerross.fr^$dnsrewrite=NOERROR;;
 ||wbnvp.perlsinbusiness.com^$dnsrewrite=NOERROR;;
@@ -215302,6 +215467,7 @@
 ||wfwadedzk.com^$dnsrewrite=NOERROR;;
 ||wfwmem.ginote.co.kr^$dnsrewrite=NOERROR;;
 ||wfwrbo.fascar.com.br^$dnsrewrite=NOERROR;;
+||wfxlcerjmcucv.space^$dnsrewrite=NOERROR;;
 ||wfziejxpcywxy.online^$dnsrewrite=NOERROR;;
 ||wfznj.jillmartin.com^$dnsrewrite=NOERROR;;
 ||wfzpcinaqpg.com^$dnsrewrite=NOERROR;;
@@ -215593,6 +215759,7 @@
 ||whopping-click.com^$dnsrewrite=NOERROR;;
 ||whoppngzrzsyz.online^$dnsrewrite=NOERROR;;
 ||whopreinfersinuate.cfd^$dnsrewrite=NOERROR;;
+||whopsspears.com^$dnsrewrite=NOERROR;;
 ||whorishcropped.rest^$dnsrewrite=NOERROR;;
 ||whorledebbets.cyou^$dnsrewrite=NOERROR;;
 ||whorlekiddush.com^$dnsrewrite=NOERROR;;
@@ -216012,6 +216179,7 @@
 ||withnimhexeris.com^$dnsrewrite=NOERROR;;
 ||withoutandwhich.com^$dnsrewrite=NOERROR;;
 ||withouthuzzah.com^$dnsrewrite=NOERROR;;
+||withoutmoetlairy.cfd^$dnsrewrite=NOERROR;;
 ||withreadily.com^$dnsrewrite=NOERROR;;
 ||withsecurify.com^$dnsrewrite=NOERROR;;
 ||withsharks.com^$dnsrewrite=NOERROR;;
@@ -217151,6 +217319,7 @@
 ||wttd.madeleine.gr^$dnsrewrite=NOERROR;;
 ||wtufqkijiqssw.site^$dnsrewrite=NOERROR;;
 ||wtugrhpg.papaia.com.au^$dnsrewrite=NOERROR;;
+||wtuwgbjrkj.com^$dnsrewrite=NOERROR;;
 ||wtwfocbffqqzdz.com^$dnsrewrite=NOERROR;;
 ||wtwqoyfdsdekg.website^$dnsrewrite=NOERROR;;
 ||wtxtnklhhshhl.site^$dnsrewrite=NOERROR;;
@@ -217242,6 +217411,7 @@
 ||wuvudpywmvqoo.online^$dnsrewrite=NOERROR;;
 ||wuvvpfgbqlfxy.site^$dnsrewrite=NOERROR;;
 ||wuwogyfkwifph.site^$dnsrewrite=NOERROR;;
+||wuwwgsrvcekbv.online^$dnsrewrite=NOERROR;;
 ||wuxhettgdwgfe.online^$dnsrewrite=NOERROR;;
 ||wuxhiy.wenz.at^$dnsrewrite=NOERROR;;
 ||wuytb.com^$dnsrewrite=NOERROR;;
@@ -220650,6 +220820,7 @@
 ||xfztgxt.com^$dnsrewrite=NOERROR;;
 ||xg4ken.com^$dnsrewrite=NOERROR;;
 ||xg4zw7.zuhrn4xjhyq5wm.cyou^$dnsrewrite=NOERROR;;
+||xgatoubrklgkb.space^$dnsrewrite=NOERROR;;
 ||xgatpk.latostadora.com^$dnsrewrite=NOERROR;;
 ||xgatxm3hz.ajamoye.com^$dnsrewrite=NOERROR;;
 ||xgaxtbrifshmc.website^$dnsrewrite=NOERROR;;
@@ -220730,6 +220901,7 @@
 ||xhdxoyupdowfb.space^$dnsrewrite=NOERROR;;
 ||xhdzr.nutrafol.com^$dnsrewrite=NOERROR;;
 ||xhe87zexdk.com^$dnsrewrite=NOERROR;;
+||xhehiushctdgf.website^$dnsrewrite=NOERROR;;
 ||xhejkdggllorj.site^$dnsrewrite=NOERROR;;
 ||xheqbc.cn^$dnsrewrite=NOERROR;;
 ||xheyqnwbsemjc.website^$dnsrewrite=NOERROR;;
@@ -220865,6 +221037,7 @@
 ||xiqtuegppgjra.website^$dnsrewrite=NOERROR;;
 ||xiqvza.dickblick.com^$dnsrewrite=NOERROR;;
 ||xiqznd.termecomano.it^$dnsrewrite=NOERROR;;
+||xirmutvuroj.in^$dnsrewrite=NOERROR;;
 ||xiroiirhaqhru.space^$dnsrewrite=NOERROR;;
 ||xirses.wargo.jp^$dnsrewrite=NOERROR;;
 ||xirugcrbfagsb.space^$dnsrewrite=NOERROR;;
@@ -222373,6 +222546,7 @@
 ||xogwwjckgvwht.site^$dnsrewrite=NOERROR;;
 ||xogzdcvdylxqg.site^$dnsrewrite=NOERROR;;
 ||xohhed.macway.com^$dnsrewrite=NOERROR;;
+||xoibpuajrrpkm.space^$dnsrewrite=NOERROR;;
 ||xoiiasdpsdoasdpojas.com^$dnsrewrite=NOERROR;;
 ||xoioaiiryhdti.space^$dnsrewrite=NOERROR;;
 ||xoiuprsewuyst.site^$dnsrewrite=NOERROR;;
@@ -222442,6 +222616,7 @@
 ||xphones-2019.info^$dnsrewrite=NOERROR;;
 ||xphotos-album.com^$dnsrewrite=NOERROR;;
 ||xphotos.net^$dnsrewrite=NOERROR;;
+||xphzkptqmfsbm.website^$dnsrewrite=NOERROR;;
 ||xpicj1.cc^$dnsrewrite=NOERROR;;
 ||xpictures.net^$dnsrewrite=NOERROR;;
 ||xpihripcao.in^$dnsrewrite=NOERROR;;
@@ -223679,6 +223854,7 @@
 ||ydkwmya.com^$dnsrewrite=NOERROR;;
 ||ydkxuqwwpzivm.space^$dnsrewrite=NOERROR;;
 ||ydlvc.sexplorapr.com^$dnsrewrite=NOERROR;;
+||ydmfiquboahcl.online^$dnsrewrite=NOERROR;;
 ||ydndlpotdqbur.site^$dnsrewrite=NOERROR;;
 ||ydnial.crabtree-evelyn.com^$dnsrewrite=NOERROR;;
 ||ydoirr.janvanderstorm.de^$dnsrewrite=NOERROR;;
@@ -224098,6 +224274,7 @@
 ||yin1.zgpingshu.com^$dnsrewrite=NOERROR;;
 ||yindsxogkykru.space^$dnsrewrite=NOERROR;;
 ||yingnanyqq.com^$dnsrewrite=NOERROR;;
+||yinmorbus.com^$dnsrewrite=NOERROR;;
 ||yinooo.com^$dnsrewrite=NOERROR;;
 ||yinsgyppo.rest^$dnsrewrite=NOERROR;;
 ||yinteukrestinafu.com^$dnsrewrite=NOERROR;;
@@ -224135,6 +224312,7 @@
 ||yiwk.com^$dnsrewrite=NOERROR;;
 ||yiwnwjzhlce.com^$dnsrewrite=NOERROR;;
 ||yiwqcxwajqouq.website^$dnsrewrite=NOERROR;;
+||yixiginxurayk.website^$dnsrewrite=NOERROR;;
 ||yixiu.us^$dnsrewrite=NOERROR;;
 ||yixvbp.merkal.com^$dnsrewrite=NOERROR;;
 ||yiy05u9hu5o2.app.tapmyback.com^$dnsrewrite=NOERROR;;
@@ -224143,6 +224321,7 @@
 ||yiygqp.obramax.com.br^$dnsrewrite=NOERROR;;
 ||yizjfsgpdtkpq.space^$dnsrewrite=NOERROR;;
 ||yizlda.crocs.co.uk^$dnsrewrite=NOERROR;;
+||yizwpadmieynp.space^$dnsrewrite=NOERROR;;
 ||yjakwxjgjdweg.site^$dnsrewrite=NOERROR;;
 ||yjbbefafnukqy.com^$dnsrewrite=NOERROR;;
 ||yjdzqszsqttiy.store^$dnsrewrite=NOERROR;;
@@ -225716,6 +225895,7 @@
 ||zasjfget.xyz^$dnsrewrite=NOERROR;;
 ||zasqpmhvxuikt.space^$dnsrewrite=NOERROR;;
 ||zaswcaapdwzi.in^$dnsrewrite=NOERROR;;
+||zaswrahuvvru.in^$dnsrewrite=NOERROR;;
 ||zat.io^$dnsrewrite=NOERROR;;
 ||zatesdizen.net.mydays.de^$dnsrewrite=NOERROR;;
 ||zatodr.trenbe.com^$dnsrewrite=NOERROR;;
@@ -225766,6 +225946,7 @@
 ||zbhblutftghug.site^$dnsrewrite=NOERROR;;
 ||zbhdnkfts.com^$dnsrewrite=NOERROR;;
 ||zbhuafx.com^$dnsrewrite=NOERROR;;
+||zbhugtnlfspno.website^$dnsrewrite=NOERROR;;
 ||zbk.fapnow.xxx^$dnsrewrite=NOERROR;;
 ||zbkrmwrzftiav.site^$dnsrewrite=NOERROR;;
 ||zblbp.dukeshealth.com.au^$dnsrewrite=NOERROR;;
@@ -226313,6 +226494,7 @@
 ||zgttfnkcztzpjc.com^$dnsrewrite=NOERROR;;
 ||zgtvi2inmc9o.fo9wlrmetlec8qkpkmtl216g.cyou^$dnsrewrite=NOERROR;;
 ||zgtwzq.xyz^$dnsrewrite=NOERROR;;
+||zgufqqyryecyj.online^$dnsrewrite=NOERROR;;
 ||zgufsietwrteo.website^$dnsrewrite=NOERROR;;
 ||zguj867pwxfn1.pm4f6lilob5wu172thyt6jb.cyou^$dnsrewrite=NOERROR;;
 ||zgumwv.stepstone.de^$dnsrewrite=NOERROR;;
@@ -227607,6 +227789,7 @@
 ||zwaar.net^$dnsrewrite=NOERROR;;
 ||zwatgf.megaknihy.cz^$dnsrewrite=NOERROR;;
 ||zwbngpnpa.com^$dnsrewrite=NOERROR;;
+||zwbodmccixhnx.space^$dnsrewrite=NOERROR;;
 ||zwbrwixdzgxve.site^$dnsrewrite=NOERROR;;
 ||zwcobi4zhtqg9keo9139.tlf1lthzufjvkhr5kqo.cyou^$dnsrewrite=NOERROR;;
 ||zwcuougbmsdbl.online^$dnsrewrite=NOERROR;;
@@ -227744,6 +227927,7 @@
 ||zybveu.swappie.com^$dnsrewrite=NOERROR;;
 ||zybzze.talisajewellery.com^$dnsrewrite=NOERROR;;
 ||zycnof.distrelec.de^$dnsrewrite=NOERROR;;
+||zyctyhixejivr.online^$dnsrewrite=NOERROR;;
 ||zydecipy.kajskjul8.se^$dnsrewrite=NOERROR;;
 ||zyek35wsn.com^$dnsrewrite=NOERROR;;
 ||zyfh.zurichopenair.ch^$dnsrewrite=NOERROR;;
